@@ -6,16 +6,16 @@
 
 | Nama | NRP | Kontribusi |
 |---|---|---|
-| [Nama 1] | [NRP 1] | [contoh: Task A data understanding, data dictionary] |
-| [Nama 2] | [NRP 2] | [contoh: Task B quality assessment, issue log] |
+| Christian Zarkasie | 5052251002 | Task A, Task B |
+| Clifton Pratomo | 5052251005 | Task A, Task C |
 
 ## Tujuan Proyek
 
 Menyiapkan dataset Hotel Booking Demand agar siap dianalisis melalui tahapan data gathering, data understanding, data quality assessment, cleaning, transformation, dan validation, lalu menjawab tiga analytical questions:
 
-1. [Analytical question 1]
-2. [Analytical question 2]
-3. [Analytical question 3]
+1. Faktor apa yang mempengaruhi tingginya tingkat pembatalan booking, dan apakah polanya berbeda antara City Hotel dan Resort Hotel?
+2. Bagaimana pola musiman ADR sepanjang tahun, dan apakah berbeda antara City Hotel dan Resort Hotel?
+3. Segmen pasar dan negara asal mana saja yang paling banyak booking yang tidak dibatalkan, dan berapa lama menginapnya?
 
 ## Dataset
 
