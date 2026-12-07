@@ -1,0 +1,16 @@
+kode,check,jenis,status,detail
+V01,Kolom wajib tersedia,Struktur,PASS,semua kolom ada
+V02,Tipe data sesuai target,Tipe data,PASS,44 kolom sesuai
+V03,Tidak ada missing value,Kelengkapan,PASS,0 sel kosong
+V04,Nilai kategori sesuai domain,Domain,PASS,semua kategori sesuai domain
+V05,Nilai numerik sesuai domain,Domain,PASS,13 aturan terpenuhi
+V06,Format kode country dan agent,Domain,PASS,format country dan agent sesuai
+V07,"Lolos business rules (R1-R6, BR1, BR7)",Konsistensi antar kolom,PASS,8 aturan terpenuhi
+V08,Variabel turunan konsisten,Konsistensi internal,PASS,12 fitur konsisten
+V09,Identifier unik,Identifier,PASS,3 identifier unik
+V10,Tidak ada baris hilang tanpa tercatat,Konservasi data,PASS,"bersih 118,955 + karantina 435 = 119,390 | raw 119,390"
+V11,Isi karantina tepat dan berisi nilai asli,Karantina,PASS,435 baris karantina tepat dan berisi nilai asli
+V12,Merge mempertahankan struktur,Integrasi,PASS,6 aturan struktur terpenuhi
+V13,Gabungan H1 + H2 identik dengan hotels.csv,Integrasi sumber,PASS,"(119390, 32) identik dengan hotels.csv"
+V14,File output bisa dibaca ulang tanpa perubahan,Reproducibility,PASS,"tipe sama: True, isi sama: True"
+V15,Pipeline deterministik,Reproducibility,PASS,"run ke-2: bersih identik = True, karantina identik = True"
