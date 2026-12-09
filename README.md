@@ -6,8 +6,8 @@
 
 | Nama | NRP | Kontribusi |
 |---|---|---|
-| Christian Zarkasie | 5052251002 | Task A, Task B |
-| Clifton Pratomo | 5052251005 | Task A, Task C |
+| Christian Zarkasie | 5052251002 | Task A, Task B, Task E |
+| Clifton Pratomo | 5052251005 | Task A, Task C, Task D |
 
 ## Tujuan Proyek
 
