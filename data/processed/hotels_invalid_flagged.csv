@@ -1,0 +1,436 @@
+index_baris_raw,hotel,is_canceled,lead_time,arrival_date_year,arrival_date_month,arrival_date_week_number,arrival_date_day_of_month,stays_in_weekend_nights,stays_in_week_nights,adults,children,babies,meal,country,market_segment,distribution_channel,is_repeated_guest,previous_cancellations,previous_bookings_not_canceled,reserved_room_type,assigned_room_type,booking_changes,deposit_type,agent,company,days_in_waiting_list,customer_type,adr,required_car_parking_spaces,total_of_special_requests,reservation_status,reservation_status_date,is_invalid,jumlah_pelanggaran,kode_pelanggaran,detail_pelanggaran
+24,Resort Hotel,0,127,2015,July,27,1,2,5,2,0.0,0,HB,GBR,Offline TA/TO,TA/TO,0,0,0,D,I,0,No Deposit,115.0,,0,Contract,94.95,0,1,Check-Out,2015-07-01,True,1,R6,R6_tgl_checkout_tidak_konsisten
+313,Resort Hotel,0,90,2015,July,29,12,2,5,2,0.0,0,FB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,5.0,,0,Transient-Party,117.22,0,1,Check-Out,2015-07-12,True,1,R6,R6_tgl_checkout_tidak_konsisten
+803,Resort Hotel,0,52,2015,July,31,30,0,3,2,2.0,0,FB,ESP,Offline TA/TO,TA/TO,0,0,0,C,C,0,No Deposit,196.0,,0,Transient,280.74,1,0,Check-Out,2015-07-30,True,1,R6,R6_tgl_checkout_tidak_konsisten
+1657,Resort Hotel,0,248,2015,September,37,7,3,7,2,0.0,0,HB,GBR,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,40.0,,0,Transient,83.5,0,1,Check-Out,2015-09-07,True,1,R6,R6_tgl_checkout_tidak_konsisten
+2224,Resort Hotel,0,1,2015,October,41,6,0,3,0,0.0,0,SC,PRT,Corporate,Corporate,0,0,0,A,I,1,No Deposit,,174.0,0,Transient-Party,0.0,0,0,Check-Out,2015-10-06,True,2,R1;R6,R1_total_tamu_0;R6_tgl_checkout_tidak_konsisten
+2345,Resort Hotel,0,350,2015,October,41,9,2,5,2,0.0,0,HB,LTU,Offline TA/TO,TA/TO,0,0,0,D,D,0,No Deposit,171.0,,0,Transient,82.0,0,0,Check-Out,2015-10-09,True,1,R6,R6_tgl_checkout_tidak_konsisten
+2407,Resort Hotel,0,5,2015,October,42,11,4,5,1,0.0,0,SC,PRT,Corporate,Corporate,0,0,0,A,I,0,No Deposit,,174.0,0,Transient-Party,0.0,0,0,Check-Out,2015-10-11,True,1,R6,R6_tgl_checkout_tidak_konsisten
+2409,Resort Hotel,0,0,2015,October,42,12,0,0,0,0.0,0,SC,PRT,Corporate,Corporate,0,0,0,A,I,0,No Deposit,,174.0,0,Transient,0.0,0,0,Check-Out,2015-10-12,True,1,R1,R1_total_tamu_0
+2420,Resort Hotel,0,283,2015,October,42,12,2,5,2,0.0,0,BB,FRA,Groups,Direct,0,0,0,E,F,0,No Deposit,273.0,,0,Transient-Party,79.0,0,0,Check-Out,2015-10-12,True,1,R6,R6_tgl_checkout_tidak_konsisten
+3181,Resort Hotel,0,36,2015,November,47,20,1,2,0,0.0,0,SC,ESP,Groups,TA/TO,0,0,0,A,C,0,No Deposit,38.0,,0,Transient-Party,0.0,0,0,Check-Out,2015-11-23,True,1,R1,R1_total_tamu_0
+3684,Resort Hotel,0,165,2015,December,53,30,1,4,0,0.0,0,SC,PRT,Groups,TA/TO,0,0,0,A,A,1,No Deposit,308.0,,122,Transient-Party,0.0,0,0,Check-Out,2016-01-04,True,1,R1,R1_total_tamu_0
+3708,Resort Hotel,0,165,2015,December,53,30,2,4,0,0.0,0,SC,PRT,Groups,TA/TO,0,0,0,A,C,1,No Deposit,308.0,,122,Transient-Party,0.0,0,0,Check-Out,2016-01-05,True,1,R1,R1_total_tamu_0
+4127,Resort Hotel,1,0,2016,February,8,15,0,0,0,0.0,0,SC,,Offline TA/TO,TA/TO,0,0,0,P,P,0,No Deposit,,383.0,0,Transient,0.0,0,0,Canceled,2016-02-15,True,1,R1,R1_total_tamu_0
+5957,Resort Hotel,0,139,2016,May,21,17,2,6,2,0.0,0,HB,IRL,Offline TA/TO,TA/TO,0,0,0,E,I,0,No Deposit,143.0,,0,Transient,5.25,0,0,Check-Out,2016-05-17,True,1,R6,R6_tgl_checkout_tidak_konsisten
+6755,Resort Hotel,0,186,2016,June,27,29,4,10,1,0.0,0,HB,DEU,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,69.0,,0,Transient,62.9,0,2,Check-Out,2016-06-29,True,1,R6,R6_tgl_checkout_tidak_konsisten
+6756,Resort Hotel,0,186,2016,June,27,29,4,10,2,0.0,0,HB,DEU,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,69.0,,0,Transient,80.2,0,2,Check-Out,2016-06-29,True,1,R6,R6_tgl_checkout_tidak_konsisten
+6800,Resort Hotel,0,149,2016,July,27,2,4,6,2,0.0,0,HB,DEU,Offline TA/TO,TA/TO,0,0,0,D,I,0,No Deposit,69.0,,0,Transient,1.8,0,1,Check-Out,2016-07-02,True,1,R6,R6_tgl_checkout_tidak_konsisten
+6833,Resort Hotel,0,198,2016,July,28,4,4,10,2,0.0,0,HB,POL,Offline TA/TO,TA/TO,0,0,0,D,D,0,No Deposit,69.0,,0,Transient,128.35,0,1,Check-Out,2016-07-04,True,1,R6,R6_tgl_checkout_tidak_konsisten
+6835,Resort Hotel,0,198,2016,July,28,4,4,10,2,0.0,0,HB,POL,Offline TA/TO,TA/TO,0,0,0,D,D,0,No Deposit,69.0,,0,Transient,128.35,0,1,Check-Out,2016-07-04,True,1,R6,R6_tgl_checkout_tidak_konsisten
+7865,Resort Hotel,0,223,2016,August,36,30,2,8,2,0.0,0,SC,GBR,Offline TA/TO,TA/TO,0,0,0,E,I,0,No Deposit,40.0,,0,Contract,0.0,0,0,Check-Out,2016-08-30,True,1,R6,R6_tgl_checkout_tidak_konsisten
+7877,Resort Hotel,0,194,2016,August,36,31,4,10,2,0.0,0,HB,DEU,Offline TA/TO,TA/TO,0,0,0,A,A,1,No Deposit,75.0,,0,Transient,86.46,0,0,Check-Out,2016-08-31,True,1,R6,R6_tgl_checkout_tidak_konsisten
+7886,Resort Hotel,0,223,2016,September,36,1,2,3,2,0.0,0,HB,PRT,Direct,Direct,0,0,0,A,I,2,No Deposit,250.0,,0,Transient,153.0,0,0,Check-Out,2016-09-01,True,1,R6,R6_tgl_checkout_tidak_konsisten
+7923,Resort Hotel,0,265,2016,September,36,2,2,5,2,0.0,0,HB,LTU,Offline TA/TO,TA/TO,0,0,0,A,I,0,No Deposit,171.0,,0,Transient,100.0,0,0,Check-Out,2016-09-02,True,1,R6,R6_tgl_checkout_tidak_konsisten
+7929,Resort Hotel,0,265,2016,September,36,2,2,5,2,0.0,0,HB,LTU,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,171.0,,0,Transient,101.43,0,0,Check-Out,2016-09-02,True,1,R6,R6_tgl_checkout_tidak_konsisten
+7932,Resort Hotel,0,265,2016,September,36,2,2,5,2,0.0,0,HB,LTU,Offline TA/TO,TA/TO,0,0,0,A,I,0,No Deposit,171.0,,0,Transient,100.0,0,0,Check-Out,2016-09-02,True,1,R6,R6_tgl_checkout_tidak_konsisten
+8148,Resort Hotel,0,229,2016,September,38,14,1,4,2,0.0,0,BB,GBR,Online TA,TA/TO,0,0,0,E,I,0,No Deposit,240.0,,0,Transient,114.0,0,1,Check-Out,2016-09-14,True,1,R6,R6_tgl_checkout_tidak_konsisten
+9376,Resort Hotel,1,0,2016,November,48,21,0,0,0,0.0,0,SC,,Offline TA/TO,TA/TO,0,0,0,P,P,0,No Deposit,,386.0,0,Group,0.0,0,0,Canceled,2016-11-21,True,1,R1,R1_total_tamu_0
+14969,Resort Hotel,0,195,2017,March,10,5,4,6,2,0.0,0,BB,GBR,Groups,Direct,1,0,2,A,H,2,No Deposit,273.0,,0,Transient-Party,-6.38,0,0,Check-Out,2017-03-15,True,1,R3,R3_adr_negatif
+31765,Resort Hotel,0,31,2016,December,53,27,2,8,0,0.0,0,BB,PRT,Direct,Direct,0,0,0,D,D,3,No Deposit,,,0,Transient,28.0,1,0,Check-Out,2017-01-06,True,1,R1,R1_total_tamu_0
+32029,Resort Hotel,0,4,2017,January,2,14,0,1,0,0.0,0,SC,PRT,Groups,TA/TO,0,0,0,A,G,0,No Deposit,168.0,,0,Transient-Party,0.0,0,0,Check-Out,2017-01-15,True,1,R1,R1_total_tamu_0
+32827,Resort Hotel,0,46,2017,January,4,25,3,9,0,0.0,0,SC,FRA,Direct,Direct,0,0,0,A,I,8,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2017-02-06,True,1,R1,R1_total_tamu_0
+34849,Resort Hotel,0,15,2017,March,13,30,2,6,0,0.0,0,SC,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,,523.0,0,Transient-Party,0.0,0,0,Check-Out,2017-04-07,True,1,R1,R1_total_tamu_0
+34855,Resort Hotel,0,15,2017,March,13,30,2,6,0,0.0,0,SC,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,,523.0,0,Transient-Party,0.0,0,0,Check-Out,2017-04-07,True,1,R1,R1_total_tamu_0
+37459,Resort Hotel,0,1,2017,June,25,18,2,5,0,0.0,0,BB,GBR,Direct,Direct,0,0,0,A,I,6,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2017-06-25,True,1,R1,R1_total_tamu_0
+40294,City Hotel,0,62,2015,July,30,20,1,3,2,0.0,0,HB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,28.0,,0,Transient,104.0,0,0,Check-Out,2015-07-20,True,1,R6,R6_tgl_checkout_tidak_konsisten
+40392,City Hotel,0,132,2015,July,30,23,2,5,0,0.0,0,HB,PRT,Groups,TA/TO,0,0,0,A,A,4,No Deposit,1.0,,0,Transient-Party,0.0,0,0,Check-Out,2015-07-30,True,1,R1,R1_total_tamu_0
+40600,City Hotel,1,2,2015,August,32,3,1,0,2,,0,BB,PRT,Undefined,Undefined,0,0,0,B,B,0,No Deposit,,,0,Transient-Party,12.0,0,1,Canceled,2015-08-01,True,1,R7,R7_market_segment_undefined
+40679,City Hotel,1,1,2015,August,32,5,0,2,3,,0,BB,PRT,Undefined,Undefined,0,0,0,B,B,0,No Deposit,,,0,Transient-Party,18.0,0,2,Canceled,2015-08-04,True,1,R7,R7_market_segment_undefined
+40922,City Hotel,0,0,2015,August,33,9,2,0,0,0.0,0,BB,FRA,Online TA,TA/TO,0,0,0,F,B,0,No Deposit,9.0,,0,Contract,0.0,0,0,Check-Out,2015-08-11,True,1,R1,R1_total_tamu_0
+40984,City Hotel,0,1,2015,August,33,10,1,1,0,3.0,0,BB,PRT,Direct,Direct,0,0,0,B,B,1,No Deposit,,,0,Transient-Party,9.0,0,0,Check-Out,2015-08-12,True,1,R2,R2_anak_tanpa_dewasa
+41020,City Hotel,0,0,2015,August,33,10,9,20,0,0.0,0,SC,PRT,Online TA,Direct,0,0,0,E,K,20,No Deposit,,47.0,0,Transient,0.0,0,0,Check-Out,2015-09-08,True,1,R1,R1_total_tamu_0
+41048,City Hotel,0,104,2015,August,33,11,0,3,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,7.0,,0,Transient-Party,6.0,0,2,Check-Out,2015-08-14,True,1,R2,R2_anak_tanpa_dewasa
+41056,City Hotel,0,0,2015,August,33,11,0,4,0,0.0,0,BB,PRT,Online TA,Direct,0,0,0,A,K,4,No Deposit,,49.0,0,Transient-Party,0.0,0,1,Check-Out,2015-08-15,True,1,R1,R1_total_tamu_0
+41446,City Hotel,0,3,2015,August,34,16,2,0,0,2.0,0,BB,PRT,Direct,Direct,0,0,0,B,B,1,No Deposit,,,0,Transient-Party,6.0,0,1,Check-Out,2015-08-18,True,1,R2,R2_anak_tanpa_dewasa
+41952,City Hotel,0,15,2015,August,35,28,0,1,0,2.0,0,BB,PRT,Complementary,Direct,0,0,0,B,B,0,No Deposit,,45.0,0,Transient,0.0,0,1,Check-Out,2015-08-29,True,1,R2,R2_anak_tanpa_dewasa
+42452,City Hotel,1,1,2015,September,37,6,2,0,0,0.0,0,SC,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,1.0,,0,Transient-Party,0.0,0,0,Canceled,2015-09-05,True,1,R1,R1_total_tamu_0
+42591,City Hotel,0,0,2015,September,37,7,1,4,0,0.0,0,BB,SWE,Online TA,TA/TO,0,0,0,A,K,2,No Deposit,11.0,,0,Transient,0.0,0,1,Check-Out,2015-09-12,True,1,R1,R1_total_tamu_0
+42871,City Hotel,0,0,2015,September,37,11,0,2,0,0.0,0,BB,FRA,Groups,Corporate,0,0,0,A,K,1,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2015-09-13,True,1,R1,R1_total_tamu_0
+42934,City Hotel,0,4,2015,September,37,11,0,1,0,0.0,0,BB,PRT,Direct,Direct,0,0,0,A,K,0,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2015-09-12,True,1,R1,R1_total_tamu_0
+45158,City Hotel,1,48,2015,October,43,19,1,3,0,2.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,B,B,0,No Deposit,13.0,,0,Transient-Party,6.0,0,1,Canceled,2015-09-02,True,1,R2,R2_anak_tanpa_dewasa
+46132,City Hotel,1,6,2015,December,51,13,1,0,0,3.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,8.0,,0,Transient-Party,104.25,0,1,Canceled,2015-12-10,True,1,R2,R2_anak_tanpa_dewasa
+46150,City Hotel,0,6,2015,December,51,18,0,1,0,2.0,1,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,77.0,0,2,Check-Out,2015-12-19,True,1,R2,R2_anak_tanpa_dewasa
+46181,City Hotel,0,3,2015,December,52,22,2,7,1,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9.0,,0,Transient,67.5,0,0,Check-Out,2015-12-23,True,1,R6,R6_tgl_checkout_tidak_konsisten
+46186,City Hotel,0,1,2015,December,52,23,0,3,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,6.0,0,0,Check-Out,2015-12-26,True,1,R2,R2_anak_tanpa_dewasa
+46196,City Hotel,1,12,2015,December,52,24,0,2,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,77.25,0,1,Canceled,2015-12-19,True,1,R2,R2_anak_tanpa_dewasa
+46220,City Hotel,0,7,2015,December,52,26,2,1,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,83.58,0,0,Check-Out,2015-12-29,True,1,R2,R2_anak_tanpa_dewasa
+46488,City Hotel,0,30,2016,January,2,3,1,0,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,2,No Deposit,9.0,,0,Transient-Party,15.0,0,1,Check-Out,2016-01-04,True,1,R2,R2_anak_tanpa_dewasa
+46546,City Hotel,0,33,2016,January,2,6,0,2,0,2.0,0,BB,BRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,6.0,0,1,Check-Out,2016-01-08,True,1,R2,R2_anak_tanpa_dewasa
+46559,City Hotel,0,0,2016,January,2,7,0,1,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,6.0,0,0,Check-Out,2016-01-08,True,1,R2,R2_anak_tanpa_dewasa
+46619,City Hotel,0,37,2016,January,3,12,0,2,2,0.0,10,BB,PRT,Online TA,TA/TO,0,0,0,D,D,1,No Deposit,9.0,,0,Transient,84.45,0,1,Check-Out,2016-01-14,True,1,R5,R5_bayi_tidak_realistis
+46646,City Hotel,0,40,2016,January,3,14,0,3,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,6.0,0,1,Check-Out,2016-01-17,True,1,R2,R2_anak_tanpa_dewasa
+46648,City Hotel,0,40,2016,January,3,14,0,3,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,6.0,0,1,Check-Out,2016-01-17,True,1,R2,R2_anak_tanpa_dewasa
+46655,City Hotel,0,40,2016,January,3,14,0,3,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,6.67,0,1,Check-Out,2016-01-17,True,1,R2,R2_anak_tanpa_dewasa
+46688,City Hotel,1,11,2016,January,3,15,2,2,0,2.0,0,BB,OMN,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,77.25,0,0,Canceled,2016-01-11,True,1,R2,R2_anak_tanpa_dewasa
+46740,City Hotel,1,16,2016,January,4,18,1,3,0,2.0,0,BB,BRA,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient-Party,77.25,0,0,Canceled,2016-01-04,True,1,R2,R2_anak_tanpa_dewasa
+47046,City Hotel,1,43,2016,February,6,5,1,2,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,69.53,0,0,Canceled,2016-01-18,True,1,R2,R2_anak_tanpa_dewasa
+47074,City Hotel,0,35,2016,February,6,6,1,1,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,69.5,0,1,Check-Out,2016-02-08,True,1,R2,R2_anak_tanpa_dewasa
+47110,City Hotel,0,46,2016,February,7,7,2,3,0,1.0,0,BB,PRT,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient,63.12,0,0,Check-Out,2016-02-12,True,1,R2,R2_anak_tanpa_dewasa
+47121,City Hotel,1,44,2016,February,7,8,1,3,0,2.0,0,BB,ITA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,66.5,0,1,Canceled,2016-01-26,True,1,R2,R2_anak_tanpa_dewasa
+47133,City Hotel,0,64,2016,February,7,9,0,3,0,2.0,0,BB,POL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,69.5,0,1,Check-Out,2016-02-12,True,1,R2,R2_anak_tanpa_dewasa
+47166,City Hotel,1,1,2016,February,7,11,0,3,0,0.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,0.0,0,1,No-Show,2016-02-11,True,1,R1,R1_total_tamu_0
+47175,City Hotel,0,40,2016,February,7,11,1,3,0,2.0,0,BB,KOR,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient-Party,67.15,0,0,Check-Out,2016-02-15,True,1,R2,R2_anak_tanpa_dewasa
+47180,City Hotel,0,0,2016,February,7,12,0,1,0,0.0,0,SC,PRT,Complementary,Corporate,0,0,0,D,A,2,No Deposit,,45.0,0,Transient,0.0,0,2,Check-Out,2016-02-13,True,1,R1,R1_total_tamu_0
+47201,City Hotel,0,37,2016,February,7,12,1,2,0,2.0,0,BB,USA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,69.5,0,1,Check-Out,2016-02-15,True,1,R2,R2_anak_tanpa_dewasa
+47434,City Hotel,0,73,2016,February,9,21,2,1,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient-Party,69.53,0,1,Check-Out,2016-02-24,True,1,R2,R2_anak_tanpa_dewasa
+47444,City Hotel,0,48,2016,February,9,21,2,4,0,0.0,0,SC,CHE,Direct,Direct,0,0,0,B,K,2,No Deposit,14.0,,0,Transient-Party,56.27,0,0,Check-Out,2016-02-27,True,1,R1,R1_total_tamu_0
+47568,City Hotel,1,65,2016,February,9,27,2,2,0,2.0,0,BB,ITA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,65.66,0,0,Canceled,2016-02-20,True,1,R2,R2_anak_tanpa_dewasa
+47817,City Hotel,1,7,2016,March,10,4,2,2,0,2.0,0,BB,CHN,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,85.96,0,1,Canceled,2016-03-01,True,1,R2,R2_anak_tanpa_dewasa
+48224,City Hotel,1,72,2016,March,12,19,0,1,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient-Party,78.0,0,0,Canceled,2016-01-11,True,1,R2,R2_anak_tanpa_dewasa
+48233,City Hotel,1,75,2016,March,12,19,2,1,0,2.0,0,BB,MEX,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,78.0,0,0,Canceled,2016-03-18,True,1,R2,R2_anak_tanpa_dewasa
+48455,City Hotel,0,107,2016,March,13,23,2,5,0,2.0,0,BB,CHE,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient-Party,75.0,0,1,Check-Out,2016-03-30,True,1,R2,R2_anak_tanpa_dewasa
+48508,City Hotel,0,108,2016,March,13,24,2,3,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,8.0,,0,Transient-Party,120.0,0,1,Check-Out,2016-03-29,True,1,R2,R2_anak_tanpa_dewasa
+48515,City Hotel,1,35,2016,March,13,25,0,1,2,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,1,Non Refund,12.0,,0,Transient,5400.0,0,0,Canceled,2016-02-19,True,1,R4,R4_adr_ekstrem
+48630,City Hotel,0,34,2016,March,13,25,2,2,0,2.0,0,BB,AUT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,79.8,0,2,Check-Out,2016-03-29,True,1,R2,R2_anak_tanpa_dewasa
+48775,City Hotel,1,123,2016,March,14,30,0,3,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,89.92,0,0,Canceled,2016-01-13,True,1,R2,R2_anak_tanpa_dewasa
+48846,City Hotel,0,113,2016,March,14,31,0,3,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,78.0,0,1,Check-Out,2016-04-03,True,1,R2,R2_anak_tanpa_dewasa
+48900,City Hotel,0,109,2016,April,14,1,2,4,0,1.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,73.74,0,1,Check-Out,2016-04-07,True,1,R2,R2_anak_tanpa_dewasa
+49007,City Hotel,1,147,2016,April,15,4,1,3,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,2,No Deposit,9.0,,0,Transient-Party,6.0,0,1,Canceled,2016-03-28,True,1,R2,R2_anak_tanpa_dewasa
+49015,City Hotel,0,91,2016,April,15,4,1,3,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,73.74,0,0,Check-Out,2016-04-08,True,1,R2,R2_anak_tanpa_dewasa
+49264,City Hotel,1,173,2016,April,15,8,2,3,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,21.0,,0,Transient-Party,0.0,0,0,Canceled,2016-03-29,True,1,R1,R1_total_tamu_0
+49403,City Hotel,0,123,2016,April,16,12,0,5,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,81.5,0,1,Check-Out,2016-04-17,True,1,R2,R2_anak_tanpa_dewasa
+50162,City Hotel,1,68,2016,April,18,24,2,2,0,2.0,0,BB,NLD,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,9.0,,0,Transient,108.38,0,1,Canceled,2016-02-17,True,1,R2,R2_anak_tanpa_dewasa
+50701,City Hotel,0,122,2016,May,19,5,2,4,0,0.0,0,SC,PRT,Online TA,TA/TO,0,0,0,E,K,3,No Deposit,11.0,,0,Transient,50.87,0,0,Check-Out,2016-05-11,True,1,R1,R1_total_tamu_0
+50702,City Hotel,0,122,2016,May,19,5,2,4,0,0.0,0,SC,CHE,Online TA,TA/TO,0,0,0,E,K,3,No Deposit,11.0,,0,Transient,50.87,0,0,Check-Out,2016-05-11,True,1,R1,R1_total_tamu_0
+51330,City Hotel,1,9,2016,May,21,18,0,2,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,119.5,0,0,Canceled,2016-05-17,True,1,R2,R2_anak_tanpa_dewasa
+51585,City Hotel,1,23,2016,May,21,21,2,4,0,2.0,0,BB,IND,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,128.49,0,0,Canceled,2016-05-05,True,1,R2,R2_anak_tanpa_dewasa
+52156,City Hotel,0,150,2016,May,23,31,0,3,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,95.82,0,1,Check-Out,2016-06-03,True,1,R2,R2_anak_tanpa_dewasa
+53334,City Hotel,1,45,2016,June,25,17,2,2,0,2.0,0,BB,PRT,Direct,Direct,0,0,0,B,B,0,No Deposit,,,0,Transient-Party,6.0,0,1,Canceled,2016-05-04,True,1,R2,R2_anak_tanpa_dewasa
+53641,City Hotel,1,115,2016,June,27,26,2,2,0,2.0,0,BB,SWE,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,92.12,0,0,Canceled,2016-06-23,True,1,R2,R2_anak_tanpa_dewasa
+54000,City Hotel,0,193,2016,July,28,4,3,10,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,81.82,0,2,Check-Out,2016-07-17,True,1,R2,R2_anak_tanpa_dewasa
+54025,City Hotel,0,198,2016,July,28,6,0,4,0,0.0,0,BB,GBR,Online TA,TA/TO,0,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-07-10,True,1,R1,R1_total_tamu_0
+54037,City Hotel,1,244,2016,July,28,6,2,4,0,0.0,0,SC,PRT,Offline TA/TO,TA/TO,0,0,0,E,E,0,No Deposit,19.0,,0,Transient,0.0,0,0,Canceled,2016-02-23,True,1,R1,R1_total_tamu_0
+54047,City Hotel,1,244,2016,July,28,6,2,4,0,0.0,0,SC,PRT,Offline TA/TO,TA/TO,0,0,0,E,E,0,No Deposit,19.0,,0,Transient,0.0,0,0,Canceled,2016-02-23,True,1,R1,R1_total_tamu_0
+54093,City Hotel,1,244,2016,July,28,6,2,4,0,0.0,0,SC,PRT,Offline TA/TO,TA/TO,0,0,0,E,E,0,No Deposit,19.0,,0,Transient,0.0,0,0,Canceled,2016-02-23,True,1,R1,R1_total_tamu_0
+54122,City Hotel,0,187,2016,July,28,7,0,2,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient-Party,86.5,0,1,Check-Out,2016-07-09,True,1,R2,R2_anak_tanpa_dewasa
+54136,City Hotel,1,187,2016,July,28,7,0,2,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,86.5,0,0,Canceled,2016-02-20,True,1,R2,R2_anak_tanpa_dewasa
+54140,City Hotel,0,187,2016,July,28,7,0,2,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,86.5,0,1,Check-Out,2016-07-09,True,1,R2,R2_anak_tanpa_dewasa
+54224,City Hotel,1,194,2016,July,28,9,2,1,0,2.0,0,BB,NLD,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,86.63,0,0,Canceled,2015-12-30,True,1,R2,R2_anak_tanpa_dewasa
+54410,City Hotel,0,193,2016,July,29,15,0,1,0,2.0,0,BB,CHE,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient-Party,86.5,0,0,Check-Out,2016-07-16,True,1,R2,R2_anak_tanpa_dewasa
+54472,City Hotel,0,197,2016,July,30,17,1,0,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,86.5,0,0,Check-Out,2016-07-18,True,1,R2,R2_anak_tanpa_dewasa
+54595,City Hotel,0,201,2016,July,30,21,0,1,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient-Party,86.5,0,0,Check-Out,2016-07-22,True,1,R2,R2_anak_tanpa_dewasa
+54726,City Hotel,1,59,2016,July,31,24,2,4,0,3.0,0,BB,PRT,Direct,Direct,0,0,0,B,B,0,No Deposit,,,0,Transient,9.0,0,2,Canceled,2016-06-02,True,1,R2,R2_anak_tanpa_dewasa
+54777,City Hotel,1,230,2016,July,31,26,0,3,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,86.5,0,1,Canceled,2016-01-26,True,1,R2,R2_anak_tanpa_dewasa
+54887,City Hotel,0,236,2016,July,31,28,2,4,0,2.0,0,BB,NLD,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient-Party,6.0,0,1,Check-Out,2016-08-03,True,1,R2,R2_anak_tanpa_dewasa
+54888,City Hotel,1,225,2016,July,31,28,2,4,0,3.0,0,BB,FRA,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient,79.27,0,1,Canceled,2016-06-04,True,1,R2,R2_anak_tanpa_dewasa
+54999,City Hotel,1,36,2016,August,32,2,0,3,0,2.0,0,BB,ESP,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient,118.15,0,0,Canceled,2016-06-29,True,1,R2,R2_anak_tanpa_dewasa
+55118,City Hotel,1,237,2016,August,32,5,0,2,0,2.0,0,BB,NLD,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,86.5,0,1,Canceled,2016-07-14,True,1,R2,R2_anak_tanpa_dewasa
+55319,City Hotel,1,219,2016,August,33,10,0,3,0,2.0,0,BB,MAR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,86.5,0,0,Canceled,2016-06-27,True,1,R2,R2_anak_tanpa_dewasa
+55424,City Hotel,1,14,2016,August,33,13,1,1,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,G,G,0,No Deposit,7.0,,0,Transient,0.0,0,1,Canceled,2016-07-30,True,1,R2,R2_anak_tanpa_dewasa
+55500,City Hotel,1,251,2016,August,34,14,2,3,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,81.5,0,1,Canceled,2016-07-21,True,1,R2,R2_anak_tanpa_dewasa
+55726,City Hotel,1,151,2016,August,34,19,2,3,0,2.0,0,BB,POL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,99.3,0,1,Canceled,2016-05-10,True,1,R2,R2_anak_tanpa_dewasa
+55809,City Hotel,0,256,2016,August,35,21,3,5,0,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,K,1,No Deposit,11.0,,0,Transient,57.3,0,0,Check-Out,2016-08-29,True,1,R1,R1_total_tamu_0
+55868,City Hotel,1,178,2016,August,35,23,0,3,0,2.0,0,BB,ITA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,94.62,0,1,Canceled,2016-02-27,True,1,R2,R2_anak_tanpa_dewasa
+56029,City Hotel,1,247,2016,August,35,27,1,1,0,2.0,0,BB,RUS,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,86.63,0,1,Canceled,2016-01-13,True,1,R2,R2_anak_tanpa_dewasa
+56176,City Hotel,1,156,2016,August,36,31,0,3,0,2.0,0,BB,ITA,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,108.66,0,0,Canceled,2016-08-11,True,1,R2,R2_anak_tanpa_dewasa
+56293,City Hotel,1,179,2016,September,36,2,2,5,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,B,3,No Deposit,9.0,,0,Transient-Party,121.01,0,0,Canceled,2016-09-01,True,1,R2,R2_anak_tanpa_dewasa
+56383,City Hotel,1,62,2016,September,37,4,2,2,0,2.0,0,BB,USA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,96.23,0,0,Canceled,2016-07-04,True,1,R2,R2_anak_tanpa_dewasa
+56392,City Hotel,1,40,2016,September,37,4,2,5,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,106.9,0,0,Canceled,2016-08-02,True,1,R2,R2_anak_tanpa_dewasa
+56644,City Hotel,1,17,2016,September,37,9,1,2,0,2.0,0,BB,NLD,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,109.45,0,2,Canceled,2016-09-09,True,1,R2,R2_anak_tanpa_dewasa
+56754,City Hotel,1,32,2016,September,38,12,1,4,0,2.0,0,BB,SAU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,124.25,0,0,No-Show,2016-09-12,True,1,R2,R2_anak_tanpa_dewasa
+57038,City Hotel,1,31,2016,September,38,16,2,2,0,2.0,0,BB,TZA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,124.25,0,2,No-Show,2016-09-16,True,1,R2,R2_anak_tanpa_dewasa
+57211,City Hotel,1,76,2016,September,39,21,0,3,0,2.0,0,BB,IRL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,127.38,0,3,Canceled,2016-07-08,True,1,R2,R2_anak_tanpa_dewasa
+59654,City Hotel,1,158,2016,October,45,30,2,2,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,83.5,0,2,Canceled,2016-09-05,True,1,R2,R2_anak_tanpa_dewasa
+60511,City Hotel,1,255,2016,November,46,12,2,5,0,2.0,0,BB,TUR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,72.0,0,0,Canceled,2016-03-10,True,1,R2,R2_anak_tanpa_dewasa
+60651,City Hotel,1,0,2016,November,47,17,4,11,0,0.0,0,SC,,Corporate,Direct,0,0,0,P,P,0,No Deposit,,279.0,0,Transient,0.0,0,0,Canceled,2016-11-17,True,1,R1,R1_total_tamu_0
+60717,City Hotel,1,44,2016,November,47,19,0,1,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,82.44,0,2,Canceled,2016-10-27,True,1,R2,R2_anak_tanpa_dewasa
+60831,City Hotel,1,30,2016,November,48,23,0,4,0,2.0,0,BB,MAR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,77.86,0,1,Canceled,2016-11-11,True,1,R2,R2_anak_tanpa_dewasa
+60997,City Hotel,1,136,2016,November,49,28,1,4,0,2.0,0,BB,ARG,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,76.16,0,0,Canceled,2016-08-03,True,1,R2,R2_anak_tanpa_dewasa
+61036,City Hotel,1,215,2016,November,49,30,0,4,0,2.0,0,BB,ROU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,67.26,0,0,Canceled,2016-08-03,True,1,R2,R2_anak_tanpa_dewasa
+61093,City Hotel,1,195,2016,December,49,2,0,2,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,71.22,0,0,Canceled,2016-06-24,True,1,R2,R2_anak_tanpa_dewasa
+61244,City Hotel,1,0,2016,December,50,6,0,0,0,0.0,0,SC,,Complementary,Corporate,0,0,0,P,P,0,No Deposit,,279.0,0,Transient,0.0,0,0,Canceled,2016-12-06,True,1,R1,R1_total_tamu_0
+61245,City Hotel,1,0,2016,December,50,6,0,0,0,0.0,0,SC,,Complementary,Corporate,0,0,0,P,P,0,No Deposit,,279.0,0,Transient,0.0,0,0,Canceled,2016-12-06,True,1,R1,R1_total_tamu_0
+61249,City Hotel,1,0,2016,December,50,6,0,0,0,0.0,0,SC,,Complementary,Corporate,0,0,0,P,P,0,No Deposit,,279.0,0,Transient,0.0,0,0,Canceled,2016-12-06,True,1,R1,R1_total_tamu_0
+61427,City Hotel,1,9,2016,December,50,10,0,1,0,2.0,0,BB,PRT,Complementary,Direct,0,0,0,B,A,0,No Deposit,,45.0,0,Transient-Party,0.0,0,1,Canceled,2016-12-09,True,1,R2,R2_anak_tanpa_dewasa
+61696,City Hotel,1,381,2016,December,52,23,1,2,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,69.5,0,1,Canceled,2015-12-23,True,1,R2,R2_anak_tanpa_dewasa
+61788,City Hotel,1,102,2016,December,53,26,1,3,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,101.34,0,0,Canceled,2016-09-22,True,1,R2,R2_anak_tanpa_dewasa
+61933,City Hotel,1,251,2016,December,53,28,2,9,0,2.0,0,BB,CHE,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,74.29,0,2,Canceled,2016-10-13,True,1,R2,R2_anak_tanpa_dewasa
+62130,City Hotel,1,111,2017,January,1,2,1,3,0,2.0,0,BB,RUS,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,91.6,0,2,Canceled,2016-11-22,True,1,R2,R2_anak_tanpa_dewasa
+62138,City Hotel,1,268,2017,January,1,2,1,4,0,2.0,0,BB,RUS,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,141.14,0,1,Canceled,2016-06-13,True,1,R2,R2_anak_tanpa_dewasa
+62967,City Hotel,1,1,2017,January,4,25,0,2,0,0.0,0,SC,PRT,Complementary,Direct,0,0,0,E,E,1,No Deposit,,,0,Transient,0.0,0,0,Canceled,2017-01-25,True,1,R1,R1_total_tamu_0
+63292,City Hotel,1,148,2017,February,6,5,2,5,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,91.6,0,2,Canceled,2016-09-13,True,1,R2,R2_anak_tanpa_dewasa
+63796,City Hotel,1,4,2017,February,8,21,0,3,0,0.0,0,SC,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,,,0,Transient-Party,0.0,0,0,Canceled,2017-02-17,True,1,R1,R1_total_tamu_0
+63816,City Hotel,1,134,2017,February,8,22,2,4,0,2.0,0,BB,BRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,82.44,0,1,Canceled,2017-02-02,True,1,R2,R2_anak_tanpa_dewasa
+63895,City Hotel,1,148,2017,February,8,24,2,2,0,2.0,0,BB,BRA,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,91.6,0,1,Canceled,2017-02-03,True,1,R2,R2_anak_tanpa_dewasa
+64289,City Hotel,1,144,2017,March,9,4,2,1,0,2.0,0,BB,BRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,91.6,0,1,Canceled,2016-11-22,True,1,R2,R2_anak_tanpa_dewasa
+64782,City Hotel,1,0,2017,March,11,16,0,3,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,,,0,Transient,0.0,0,0,Canceled,2017-03-16,True,1,R1,R1_total_tamu_0
+64859,City Hotel,1,160,2017,March,11,17,2,6,0,2.0,0,BB,EGY,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,89.88,0,1,Canceled,2016-11-22,True,1,R2,R2_anak_tanpa_dewasa
+65110,City Hotel,1,200,2017,March,12,24,2,2,0,2.0,0,BB,HUN,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,77.86,0,2,Canceled,2016-09-17,True,1,R2,R2_anak_tanpa_dewasa
+65113,City Hotel,1,200,2017,March,12,24,2,2,0,2.0,0,BB,HUN,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,77.86,0,2,Canceled,2016-09-17,True,1,R2,R2_anak_tanpa_dewasa
+65118,City Hotel,1,172,2017,March,12,24,2,6,0,2.0,0,BB,ARE,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,84.73,0,0,Canceled,2017-02-02,True,1,R2,R2_anak_tanpa_dewasa
+65272,City Hotel,1,160,2017,March,13,30,1,3,0,2.0,0,BB,ROU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,90.46,0,2,Canceled,2016-10-31,True,1,R2,R2_anak_tanpa_dewasa
+65671,City Hotel,1,230,2017,April,14,6,0,3,0,2.0,0,BB,IRL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,101.25,0,0,Canceled,2017-01-19,True,1,R2,R2_anak_tanpa_dewasa
+65750,City Hotel,1,179,2017,April,14,7,1,2,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,110.68,0,1,Canceled,2017-01-25,True,1,R2,R2_anak_tanpa_dewasa
+65757,City Hotel,1,212,2017,April,14,7,1,2,0,2.0,0,BB,ISR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,103.05,0,3,Canceled,2016-11-14,True,1,R2,R2_anak_tanpa_dewasa
+65907,City Hotel,1,0,2017,April,15,10,0,0,0,0.0,0,SC,,Complementary,Corporate,0,0,0,P,P,0,No Deposit,,279.0,0,Transient,0.0,0,0,Canceled,2017-04-10,True,1,R1,R1_total_tamu_0
+65908,City Hotel,1,0,2017,April,15,10,0,0,0,0.0,0,SC,,Complementary,Corporate,0,0,0,P,P,0,No Deposit,,279.0,0,Transient,0.0,0,0,Canceled,2017-04-10,True,1,R1,R1_total_tamu_0
+65909,City Hotel,1,0,2017,April,15,10,0,0,0,0.0,0,SC,,Complementary,Corporate,0,0,0,P,P,0,No Deposit,,279.0,0,Transient,0.0,0,0,Canceled,2017-04-10,True,1,R1,R1_total_tamu_0
+65910,City Hotel,1,0,2017,April,15,10,0,0,0,0.0,0,SC,,Complementary,Corporate,0,0,0,P,P,0,No Deposit,,279.0,0,Transient,0.0,0,0,Canceled,2017-04-10,True,1,R1,R1_total_tamu_0
+65994,City Hotel,1,219,2017,April,15,12,0,4,0,2.0,0,BB,SWE,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient,101.25,0,0,Canceled,2016-09-15,True,1,R2,R2_anak_tanpa_dewasa
+66475,City Hotel,1,204,2017,April,16,21,0,1,0,2.0,0,BB,NLD,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,103.05,0,0,Canceled,2017-03-24,True,1,R2,R2_anak_tanpa_dewasa
+67044,City Hotel,1,232,2017,April,17,27,2,3,0,2.0,0,BB,POL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,103.05,0,3,Canceled,2017-04-07,True,1,R2,R2_anak_tanpa_dewasa
+68433,City Hotel,1,266,2017,May,20,17,0,3,0,2.0,0,BB,AUT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,108.95,0,2,Canceled,2017-01-06,True,1,R2,R2_anak_tanpa_dewasa
+68854,City Hotel,1,209,2017,May,21,21,2,4,0,2.0,0,BB,DNK,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,110.75,0,1,Canceled,2017-01-17,True,1,R2,R2_anak_tanpa_dewasa
+68989,City Hotel,1,273,2017,May,21,24,0,3,0,2.0,0,BB,AUT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,108.95,0,2,Canceled,2017-01-06,True,1,R2,R2_anak_tanpa_dewasa
+69017,City Hotel,1,310,2017,May,21,24,0,4,0,2.0,0,BB,DNK,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,99.45,0,0,Canceled,2016-08-15,True,1,R2,R2_anak_tanpa_dewasa
+69044,City Hotel,1,311,2017,May,21,24,0,4,0,2.0,0,BB,DNK,Online TA,TA/TO,0,0,0,B,B,2,No Deposit,9.0,,0,Transient,99.45,0,0,Canceled,2016-08-14,True,1,R2,R2_anak_tanpa_dewasa
+69046,City Hotel,1,310,2017,May,21,24,0,4,0,2.0,0,BB,DNK,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,99.45,0,0,Canceled,2016-08-15,True,1,R2,R2_anak_tanpa_dewasa
+69668,City Hotel,1,434,2017,June,22,3,2,1,0,0.0,0,HB,PRT,Groups,TA/TO,0,0,0,A,A,1,No Deposit,229.0,,0,Transient-Party,0.0,0,1,Canceled,2017-06-03,True,1,R1,R1_total_tamu_0
+69761,City Hotel,1,238,2017,June,23,5,2,5,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,106.35,0,1,Canceled,2016-11-14,True,1,R2,R2_anak_tanpa_dewasa
+70660,City Hotel,0,74,2017,June,25,20,0,2,3,2.0,0,BB,ITA,Online TA,TA/TO,0,0,0,F,G,5,No Deposit,9.0,,0,Transient-Party,318.5,0,1,Check-Out,2017-06-20,True,1,R6,R6_tgl_checkout_tidak_konsisten
+71384,City Hotel,1,257,2017,July,27,4,0,3,0,2.0,0,BB,BRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,93.65,0,1,Canceled,2016-12-12,True,1,R2,R2_anak_tanpa_dewasa
+71510,City Hotel,1,315,2017,July,27,7,0,1,0,2.0,0,BB,USA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,91.85,0,2,Canceled,2016-09-19,True,1,R2,R2_anak_tanpa_dewasa
+71512,City Hotel,1,315,2017,July,27,7,0,1,0,2.0,0,BB,USA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,91.85,0,2,Canceled,2016-09-19,True,1,R2,R2_anak_tanpa_dewasa
+71515,City Hotel,1,315,2017,July,27,7,0,1,0,2.0,0,BB,USA,Online TA,TA/TO,0,0,0,B,B,2,No Deposit,9.0,,0,Transient,91.85,0,2,Canceled,2016-09-19,True,1,R2,R2_anak_tanpa_dewasa
+71667,City Hotel,1,340,2017,July,28,9,2,2,0,2.0,0,BB,NOR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,90.05,0,2,Canceled,2016-09-17,True,1,R2,R2_anak_tanpa_dewasa
+72967,City Hotel,1,0,2017,August,32,11,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,0,0,0,P,P,0,No Deposit,,,0,Transient,0.0,0,0,Canceled,2017-08-11,True,1,R1,R1_total_tamu_0
+72968,City Hotel,1,0,2017,August,32,11,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,0,0,0,P,P,0,No Deposit,,,0,Transient,0.0,0,0,Canceled,2017-08-11,True,1,R1,R1_total_tamu_0
+73136,City Hotel,1,308,2017,August,33,15,0,4,0,2.0,0,BB,ITA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,96.25,0,0,Canceled,2017-01-20,True,1,R2,R2_anak_tanpa_dewasa
+73185,City Hotel,1,316,2017,August,33,16,0,3,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,104.05,0,3,Canceled,2016-12-09,True,1,R2,R2_anak_tanpa_dewasa
+76620,City Hotel,0,110,2015,July,30,25,2,2,0,0.0,0,HB,ITA,Offline TA/TO,TA/TO,0,0,0,A,A,2,No Deposit,17.0,,0,Transient-Party,0.0,0,0,Check-Out,2015-07-29,True,1,R1,R1_total_tamu_0
+76985,City Hotel,0,0,2015,August,33,11,2,10,0,0.0,0,SC,ITA,Corporate,Corporate,0,0,0,A,K,11,No Deposit,,38.0,0,Group,0.0,0,0,Check-Out,2015-08-23,True,1,R1,R1_total_tamu_0
+77001,City Hotel,0,0,2015,August,35,26,0,1,0,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,F,B,0,No Deposit,,,0,Contract,0.0,0,2,Check-Out,2015-08-27,True,1,R1,R1_total_tamu_0
+77003,City Hotel,0,0,2015,August,35,27,0,1,0,0.0,0,BB,PRT,Online TA,Direct,1,0,0,F,B,0,No Deposit,,,0,Contract,0.0,0,2,Check-Out,2015-08-28,True,1,R1,R1_total_tamu_0
+77447,City Hotel,0,0,2015,October,42,15,0,0,0,0.0,0,BB,PRT,Direct,Direct,1,0,1,A,E,0,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2015-10-15,True,1,R1,R1_total_tamu_0
+77998,City Hotel,0,3,2015,September,39,24,2,4,0,0.0,0,SC,ITA,Groups,TA/TO,0,0,0,A,D,0,No Deposit,1.0,,0,Transient-Party,0.0,0,0,Check-Out,2015-09-30,True,1,R1,R1_total_tamu_0
+78257,City Hotel,0,1,2015,October,40,3,2,2,0,0.0,0,SC,PRT,Groups,TA/TO,0,0,0,A,K,1,No Deposit,1.0,,0,Transient-Party,0.0,0,0,Check-Out,2015-10-07,True,1,R1,R1_total_tamu_0
+78586,City Hotel,0,0,2015,November,49,30,1,2,0,0.0,0,SC,PRT,Corporate,Corporate,1,0,1,A,A,2,No Deposit,,40.0,0,Transient,6.0,0,0,Check-Out,2015-12-03,True,1,R1,R1_total_tamu_0
+78656,City Hotel,0,11,2015,October,42,11,2,1,1,0.0,9,BB,GBR,Corporate,Corporate,0,0,0,A,B,1,No Deposit,95.0,,0,Transient-Party,95.0,0,0,Check-Out,2015-10-14,True,1,R5,R5_bayi_tidak_realistis
+78672,City Hotel,0,0,2015,October,42,14,0,1,0,0.0,0,BB,PRT,Direct,Corporate,1,0,0,A,B,1,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2015-10-15,True,1,R1,R1_total_tamu_0
+79077,City Hotel,0,64,2015,October,42,16,2,3,0,0.0,0,SC,FRA,Offline TA/TO,TA/TO,0,0,0,A,K,2,No Deposit,50.0,,0,Transient-Party,0.0,0,0,Check-Out,2015-10-21,True,1,R1,R1_total_tamu_0
+79596,City Hotel,0,296,2015,October,43,24,2,4,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,7.0,,0,Transient-Party,65.29,0,0,Check-Out,2015-10-30,True,1,R2,R2_anak_tanpa_dewasa
+79807,City Hotel,1,244,2016,July,28,6,2,4,0,0.0,0,SC,PRT,Offline TA/TO,TA/TO,1,1,0,E,E,0,No Deposit,19.0,,0,Transient,0.0,0,0,Canceled,2015-11-05,True,1,R1,R1_total_tamu_0
+79808,City Hotel,1,244,2016,July,28,6,2,4,0,0.0,0,SC,PRT,Offline TA/TO,TA/TO,1,1,0,E,E,0,No Deposit,19.0,,0,Transient,0.0,0,0,Canceled,2015-11-05,True,1,R1,R1_total_tamu_0
+80072,City Hotel,0,0,2015,November,46,11,0,0,0,0.0,0,SC,PRT,Direct,Direct,1,0,0,D,D,0,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2015-11-11,True,1,R1,R1_total_tamu_0
+81227,City Hotel,0,13,2015,December,49,4,1,2,0,2.0,0,BB,ESP,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient,87.08,0,1,Check-Out,2015-12-07,True,1,R2,R2_anak_tanpa_dewasa
+81375,City Hotel,1,22,2015,December,50,9,1,4,0,2.0,1,BB,PRT,Direct,Direct,0,0,0,B,B,1,No Deposit,14.0,,0,Transient,80.75,0,1,No-Show,2015-12-09,True,1,R2,R2_anak_tanpa_dewasa
+81481,City Hotel,0,4,2015,December,50,11,0,1,0,0.0,0,BB,PRT,Complementary,Direct,0,0,0,B,B,1,No Deposit,45.0,,0,Transient,0.0,0,1,Check-Out,2015-12-12,True,1,R1,R1_total_tamu_0
+82201,City Hotel,1,13,2015,December,53,29,2,5,0,2.0,0,BB,BRA,Direct,Direct,0,1,0,B,B,1,No Deposit,,,0,Transient-Party,7.8,0,1,Canceled,2015-12-23,True,1,R2,R2_anak_tanpa_dewasa
+82264,City Hotel,0,0,2015,December,52,24,0,0,0,0.0,0,BB,FRA,Offline TA/TO,TA/TO,1,0,0,D,K,1,No Deposit,28.0,,0,Transient,0.0,0,0,Check-Out,2015-12-24,True,1,R1,R1_total_tamu_0
+82265,City Hotel,0,0,2015,December,52,24,0,0,0,0.0,0,BB,FRA,Offline TA/TO,TA/TO,1,0,0,D,K,0,No Deposit,28.0,,0,Transient,0.0,0,1,Check-Out,2015-12-24,True,1,R1,R1_total_tamu_0
+82266,City Hotel,0,0,2015,December,52,24,0,0,0,0.0,0,BB,ESP,Offline TA/TO,TA/TO,1,0,0,A,K,0,No Deposit,28.0,,0,Contract,0.0,0,0,Check-Out,2015-12-24,True,1,R1,R1_total_tamu_0
+82267,City Hotel,0,0,2015,December,52,24,0,0,0,0.0,0,BB,FRA,Offline TA/TO,TA/TO,1,0,0,D,K,0,No Deposit,28.0,,0,Transient,0.0,0,0,Check-Out,2015-12-24,True,1,R1,R1_total_tamu_0
+82287,City Hotel,0,0,2017,January,3,21,0,1,0,2.0,0,BB,PRT,Direct,Direct,1,0,1,A,A,1,No Deposit,,,0,Transient,6.0,0,1,Check-Out,2017-01-22,True,1,R2,R2_anak_tanpa_dewasa
+82303,City Hotel,0,5,2015,December,52,22,0,5,0,2.0,0,BB,PRT,Complementary,Direct,0,0,0,B,B,1,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2015-12-27,True,1,R2,R2_anak_tanpa_dewasa
+82648,City Hotel,1,150,2016,March,13,24,1,3,0,2.0,0,BB,PRT,Online TA,TA/TO,0,1,0,B,B,0,No Deposit,8.0,,0,Transient-Party,6.0,0,1,Canceled,2016-01-04,True,1,R2,R2_anak_tanpa_dewasa
+82988,City Hotel,0,0,2016,January,2,8,0,2,0,3.0,0,BB,PRT,Direct,Direct,0,0,0,B,B,1,No Deposit,,,0,Transient-Party,9.0,0,1,Check-Out,2016-01-10,True,1,R2,R2_anak_tanpa_dewasa
+83205,City Hotel,0,13,2016,January,4,21,0,3,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,77.25,0,0,Check-Out,2016-01-24,True,1,R2,R2_anak_tanpa_dewasa
+83506,City Hotel,0,0,2016,February,6,4,0,1,0,0.0,0,BB,PRT,Complementary,Direct,0,0,0,D,D,0,No Deposit,45.0,,0,Transient,0.0,0,0,Check-Out,2016-02-05,True,1,R1,R1_total_tamu_0
+83637,City Hotel,0,28,2016,February,6,5,2,2,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,73.39,0,1,Check-Out,2016-02-09,True,1,R2,R2_anak_tanpa_dewasa
+83810,City Hotel,0,0,2016,February,7,11,0,2,0,0.0,0,BB,ESP,Direct,Direct,0,0,0,A,D,4,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2016-02-13,True,1,R1,R1_total_tamu_0
+84046,City Hotel,0,121,2016,February,8,15,1,3,0,2.0,0,BB,DNK,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,7.0,,0,Group,58.91,0,2,Check-Out,2016-02-19,True,1,R2,R2_anak_tanpa_dewasa
+84198,City Hotel,0,19,2016,February,8,14,3,5,0,0.0,0,BB,GBR,Online TA,TA/TO,0,0,0,A,D,1,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-02-22,True,1,R1,R1_total_tamu_0
+84454,City Hotel,0,39,2016,February,9,22,1,4,0,2.0,0,BB,FIN,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,68.76,0,0,Check-Out,2016-02-27,True,1,R2,R2_anak_tanpa_dewasa
+84542,City Hotel,0,1,2016,February,9,25,0,3,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient-Party,71.0,0,0,Check-Out,2016-02-28,True,1,R2,R2_anak_tanpa_dewasa
+85490,City Hotel,0,0,2016,March,12,16,0,0,0,0.0,0,BB,PRT,Direct,Direct,1,0,0,A,A,0,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2016-03-16,True,1,R1,R1_total_tamu_0
+85491,City Hotel,0,0,2016,March,12,16,0,0,0,0.0,0,SC,DEU,Online TA,TA/TO,1,0,0,D,K,0,No Deposit,,,0,Transient,0.0,0,1,Check-Out,2016-03-16,True,1,R1,R1_total_tamu_0
+85539,City Hotel,0,0,2016,March,11,12,2,3,0,0.0,0,SC,SVN,Online TA,TA/TO,0,0,0,A,K,1,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2016-03-17,True,1,R1,R1_total_tamu_0
+85931,City Hotel,0,9,2016,March,12,16,2,6,0,0.0,0,SC,NLD,Groups,TA/TO,0,0,0,A,K,2,No Deposit,29.0,,0,Transient,3.38,1,0,Check-Out,2016-03-24,True,1,R1,R1_total_tamu_0
+86041,City Hotel,0,130,2016,March,13,25,0,1,0,2.0,0,BB,ITA,Complementary,Direct,0,0,0,A,D,1,No Deposit,,,0,Contract,6.0,0,2,Check-Out,2016-03-26,True,1,R2,R2_anak_tanpa_dewasa
+86799,City Hotel,0,0,2016,April,15,8,0,1,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,F,B,0,No Deposit,9.0,,0,Transient-Party,6.0,1,0,Check-Out,2016-04-09,True,1,R2,R2_anak_tanpa_dewasa
+87204,City Hotel,0,70,2016,April,16,12,0,4,0,3.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,B,B,0,No Deposit,20.0,,0,Transient-Party,9.0,0,1,Check-Out,2016-04-16,True,1,R2,R2_anak_tanpa_dewasa
+88017,City Hotel,0,16,2016,March,11,11,14,35,0,0.0,0,BB,PRT,Corporate,TA/TO,0,0,0,A,K,21,No Deposit,,215.0,0,Transient-Party,0.0,0,0,Check-Out,2016-04-29,True,1,R1,R1_total_tamu_0
+88327,City Hotel,0,5,2016,April,18,27,2,5,0,0.0,0,SC,ESP,Direct,Direct,0,0,0,A,K,4,No Deposit,,,0,Transient-Party,0.0,0,0,Check-Out,2016-05-04,True,1,R1,R1_total_tamu_0
+88328,City Hotel,0,30,2016,May,19,1,2,1,0,0.0,0,SC,PRT,Offline TA/TO,TA/TO,0,0,0,A,K,3,No Deposit,52.0,,0,Transient,0.0,0,0,Check-Out,2016-05-04,True,1,R1,R1_total_tamu_0
+88357,City Hotel,0,40,2016,April,18,30,2,3,0,2.0,0,BB,NLD,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,127.83,0,1,Check-Out,2016-05-05,True,1,R2,R2_anak_tanpa_dewasa
+88439,City Hotel,0,52,2016,April,18,30,2,4,0,0.0,0,SC,SWE,Direct,Direct,0,0,0,E,K,2,No Deposit,14.0,,0,Transient-Party,136.46,0,1,Check-Out,2016-05-06,True,1,R1,R1_total_tamu_0
+88986,City Hotel,0,38,2016,May,20,13,1,2,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,127.39,0,0,Check-Out,2016-05-16,True,1,R2,R2_anak_tanpa_dewasa
+89149,City Hotel,0,53,2016,May,21,16,1,1,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,127.6,0,0,Check-Out,2016-05-18,True,1,R2,R2_anak_tanpa_dewasa
+89359,City Hotel,0,0,2016,December,52,21,0,0,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,1,2,6,A,A,1,No Deposit,94.0,,0,Transient,0.0,0,2,Check-Out,2016-12-21,True,1,R1,R1_total_tamu_0
+89360,City Hotel,0,0,2016,December,52,21,0,0,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,1,2,6,A,A,0,No Deposit,94.0,,0,Transient,0.0,0,2,Check-Out,2016-12-21,True,1,R1,R1_total_tamu_0
+89873,City Hotel,0,84,2016,May,22,26,0,2,0,2.0,0,BB,PRT,Direct,Direct,0,0,0,B,B,1,No Deposit,14.0,,0,Transient,128.78,0,0,Check-Out,2016-05-28,True,1,R2,R2_anak_tanpa_dewasa
+90117,City Hotel,0,87,2016,May,23,29,2,2,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,112.01,0,1,Check-Out,2016-06-02,True,1,R2,R2_anak_tanpa_dewasa
+90119,City Hotel,0,87,2016,May,23,29,2,2,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,112.01,0,1,Check-Out,2016-06-02,True,1,R2,R2_anak_tanpa_dewasa
+90787,City Hotel,0,14,2016,June,24,9,0,3,0,2.0,0,BB,ITA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,116.49,0,0,Check-Out,2016-06-12,True,1,R2,R2_anak_tanpa_dewasa
+90790,City Hotel,0,14,2016,June,24,9,0,3,0,2.0,1,BB,ITA,Online TA,TA/TO,0,0,0,B,B,2,No Deposit,9.0,,0,Transient,116.49,0,2,Check-Out,2016-06-12,True,1,R2,R2_anak_tanpa_dewasa
+90930,City Hotel,0,107,2016,June,23,3,3,7,0,0.0,0,SC,FRA,Groups,TA/TO,0,0,0,A,K,3,No Deposit,37.0,,0,Transient-Party,0.0,0,0,Check-Out,2016-06-13,True,1,R1,R1_total_tamu_0
+90985,City Hotel,0,34,2016,June,25,12,2,1,0,2.0,0,BB,USA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,119.5,0,1,Check-Out,2016-06-15,True,1,R2,R2_anak_tanpa_dewasa
+91151,City Hotel,0,3,2016,June,25,16,0,1,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,131.78,0,0,Check-Out,2016-06-17,True,1,R2,R2_anak_tanpa_dewasa
+91428,City Hotel,0,0,2016,June,26,21,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,D,C,1,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-06-21,True,1,R1,R1_total_tamu_0
+92132,City Hotel,0,131,2016,June,27,26,2,3,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,83.83,0,1,Check-Out,2016-07-01,True,1,R2,R2_anak_tanpa_dewasa
+92162,City Hotel,0,120,2016,June,27,30,0,2,0,2.0,0,BB,FIN,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,97.55,0,0,Check-Out,2016-07-02,True,1,R2,R2_anak_tanpa_dewasa
+92814,City Hotel,0,108,2016,July,28,5,2,5,0,0.0,0,SC,PRT,Online TA,TA/TO,0,0,0,A,K,0,No Deposit,89.0,,0,Transient,77.53,0,0,Check-Out,2016-07-12,True,1,R1,R1_total_tamu_0
+92962,City Hotel,0,55,2017,March,10,5,2,0,0,0.0,0,SC,PRT,Corporate,Corporate,1,1,9,A,K,2,No Deposit,,40.0,0,Transient,1.0,1,0,Check-Out,2017-03-07,True,1,R1,R1_total_tamu_0
+93204,City Hotel,0,159,2016,July,28,3,5,10,0,0.0,0,BB,FIN,Online TA,TA/TO,0,0,0,A,K,2,No Deposit,11.0,,0,Transient,0.0,0,1,Check-Out,2016-07-18,True,1,R1,R1_total_tamu_0
+93320,City Hotel,0,0,2016,July,30,19,0,1,0,0.0,0,BB,SWE,Direct,Direct,0,0,0,G,B,2,No Deposit,14.0,,0,Transient,0.0,0,1,Check-Out,2016-07-20,True,1,R1,R1_total_tamu_0
+93397,City Hotel,0,1,2016,July,30,20,0,1,0,0.0,0,SC,PRT,Direct,Direct,0,0,0,E,B,1,No Deposit,14.0,,0,Transient,0.0,0,0,Check-Out,2016-07-21,True,1,R1,R1_total_tamu_0
+93673,City Hotel,0,237,2016,July,31,24,1,0,0,2.0,0,BB,BEL,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient-Party,6.0,0,1,Check-Out,2016-07-25,True,1,R2,R2_anak_tanpa_dewasa
+93716,City Hotel,0,82,2016,July,30,23,2,1,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,97.54,0,1,Check-Out,2016-07-26,True,1,R2,R2_anak_tanpa_dewasa
+93753,City Hotel,0,0,2016,July,31,26,0,0,0,0.0,0,SC,PRT,Complementary,Direct,1,0,0,A,B,0,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2016-07-26,True,1,R1,R1_total_tamu_0
+93754,City Hotel,0,0,2016,July,31,26,0,0,0,0.0,0,SC,PRT,Complementary,Direct,1,0,0,A,A,0,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2016-07-26,True,1,R1,R1_total_tamu_0
+93841,City Hotel,0,72,2016,July,31,27,0,1,0,2.0,0,BB,BRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,97.54,0,0,Check-Out,2016-07-28,True,1,R2,R2_anak_tanpa_dewasa
+93905,City Hotel,0,85,2016,July,31,26,0,3,0,2.0,0,BB,CHE,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,106.54,0,1,Check-Out,2016-07-29,True,1,R2,R2_anak_tanpa_dewasa
+93918,City Hotel,0,1,2016,July,29,16,4,9,0,2.0,0,BB,FRA,Direct,Direct,0,0,0,E,A,0,No Deposit,14.0,,0,Transient,0.0,0,1,Check-Out,2016-07-29,True,1,R2,R2_anak_tanpa_dewasa
+94097,City Hotel,0,242,2016,July,31,29,0,2,0,2.0,0,BB,BEL,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient-Party,6.0,0,1,Check-Out,2016-07-31,True,1,R2,R2_anak_tanpa_dewasa
+94455,City Hotel,0,65,2016,August,32,4,0,1,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,127.38,0,1,Check-Out,2016-08-05,True,1,R2,R2_anak_tanpa_dewasa
+94563,City Hotel,0,94,2016,August,32,4,0,2,0,2.0,0,BB,BEL,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient,90.25,0,1,Check-Out,2016-08-06,True,1,R2,R2_anak_tanpa_dewasa
+94769,City Hotel,0,4,2016,August,32,5,2,2,0,0.0,0,SC,RUS,Online TA,TA/TO,0,0,0,A,K,2,No Deposit,9.0,,0,Transient,69.5,0,2,Check-Out,2016-08-09,True,1,R1,R1_total_tamu_0
+94821,City Hotel,0,1,2016,August,32,3,2,5,0,0.0,0,SC,FRA,Online TA,TA/TO,0,0,0,A,K,4,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2016-08-10,True,1,R1,R1_total_tamu_0
+95051,City Hotel,0,93,2016,August,33,13,0,1,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,109.83,0,1,Check-Out,2016-08-14,True,1,R2,R2_anak_tanpa_dewasa
+95126,City Hotel,0,14,2016,August,33,13,1,1,0,2.0,0,BB,NLD,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,138.05,0,3,Check-Out,2016-08-15,True,1,R2,R2_anak_tanpa_dewasa
+95255,City Hotel,0,136,2016,August,34,15,1,1,0,2.0,0,BB,BEL,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient-Party,120.63,0,0,Check-Out,2016-08-17,True,1,R2,R2_anak_tanpa_dewasa
+95293,City Hotel,0,14,2016,August,34,17,0,1,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,109.55,0,1,Check-Out,2016-08-18,True,1,R2,R2_anak_tanpa_dewasa
+95319,City Hotel,0,145,2016,August,34,15,1,2,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,106.32,0,0,Check-Out,2016-08-18,True,1,R2,R2_anak_tanpa_dewasa
+95385,City Hotel,0,143,2016,August,34,18,0,1,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,97.54,0,1,Check-Out,2016-08-19,True,1,R2,R2_anak_tanpa_dewasa
+95442,City Hotel,0,11,2016,August,34,19,0,1,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,127.6,0,1,Check-Out,2016-08-20,True,1,R2,R2_anak_tanpa_dewasa
+95544,City Hotel,0,88,2016,August,34,16,0,4,0,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,D,K,5,No Deposit,9.0,,0,Transient,32.85,0,2,Check-Out,2016-08-20,True,1,R1,R1_total_tamu_0
+95608,City Hotel,0,180,2016,August,34,20,0,1,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,97.54,0,1,Check-Out,2016-08-21,True,1,R2,R2_anak_tanpa_dewasa
+95646,City Hotel,0,120,2016,August,34,16,1,5,0,3.0,0,HB,FRA,Direct,Direct,0,0,0,D,D,3,No Deposit,,,0,Transient-Party,53.4,0,3,Check-Out,2016-08-22,True,1,R2,R2_anak_tanpa_dewasa
+95668,City Hotel,0,78,2016,August,34,19,1,2,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,115.68,0,1,Check-Out,2016-08-22,True,1,R2,R2_anak_tanpa_dewasa
+95700,City Hotel,0,21,2016,August,34,20,2,1,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,109.83,0,2,Check-Out,2016-08-23,True,1,R2,R2_anak_tanpa_dewasa
+95947,City Hotel,0,142,2016,August,35,21,2,3,0,2.0,0,BB,IRL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,95.79,0,1,Check-Out,2016-08-26,True,1,R2,R2_anak_tanpa_dewasa
+96106,City Hotel,0,178,2016,August,35,27,1,1,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,88.77,0,0,Check-Out,2016-08-29,True,1,R2,R2_anak_tanpa_dewasa
+96176,City Hotel,0,185,2016,August,35,25,2,3,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,2,No Deposit,9.0,,0,Transient,84.82,0,0,Check-Out,2016-08-30,True,1,R2,R2_anak_tanpa_dewasa
+96599,City Hotel,0,65,2016,August,36,31,1,4,0,0.0,0,BB,ESP,Offline TA/TO,TA/TO,0,0,0,A,K,1,No Deposit,52.0,,0,Transient,0.0,0,0,Check-Out,2016-09-05,True,1,R1,R1_total_tamu_0
+96648,City Hotel,0,36,2016,August,35,27,3,6,0,0.0,0,SC,ESP,Online TA,TA/TO,0,0,0,A,K,2,No Deposit,9.0,,0,Transient,89.2,0,2,Check-Out,2016-09-05,True,1,R1,R1_total_tamu_0
+96795,City Hotel,0,186,2016,September,37,4,2,2,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient-Party,112.01,0,1,Check-Out,2016-09-08,True,1,R2,R2_anak_tanpa_dewasa
+96810,City Hotel,0,125,2016,August,35,25,4,10,0,0.0,0,SC,PRT,Direct,Direct,0,0,0,A,K,4,No Deposit,,,0,Transient-Party,0.0,0,1,Check-Out,2016-09-08,True,1,R1,R1_total_tamu_0
+97746,City Hotel,0,34,2016,September,39,18,2,0,0,2.0,0,BB,CHL,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient-Party,124.25,0,1,Check-Out,2016-09-20,True,1,R2,R2_anak_tanpa_dewasa
+98004,City Hotel,0,3,2016,September,39,20,0,3,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,155.68,0,4,Check-Out,2016-09-23,True,1,R2,R2_anak_tanpa_dewasa
+98045,City Hotel,0,33,2016,September,39,20,0,4,0,0.0,0,SC,PRT,Direct,Direct,0,0,0,A,K,5,No Deposit,,288.0,6,Transient-Party,0.0,0,0,Check-Out,2016-09-24,True,1,R1,R1_total_tamu_0
+98046,City Hotel,0,42,2016,August,35,27,8,20,0,0.0,0,BB,USA,Online TA,TA/TO,0,0,0,D,K,2,No Deposit,7.0,,0,Transient,0.0,0,1,Check-Out,2016-09-24,True,1,R1,R1_total_tamu_0
+98405,City Hotel,0,107,2016,September,39,24,2,3,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,D,0,No Deposit,9.0,,0,Transient,127.38,0,3,Check-Out,2016-09-29,True,1,R2,R2_anak_tanpa_dewasa
+98492,City Hotel,0,1,2016,September,38,17,4,9,0,0.0,0,SC,PRT,Online TA,TA/TO,0,0,0,D,K,2,No Deposit,9.0,,0,Transient,16.92,0,1,Check-Out,2016-09-30,True,1,R1,R1_total_tamu_0
+99032,City Hotel,0,71,2016,October,41,7,0,1,0,2.0,0,BB,CHE,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,108.0,0,1,Check-Out,2016-10-08,True,1,R2,R2_anak_tanpa_dewasa
+99260,City Hotel,0,15,2016,October,41,6,2,3,0,0.0,0,BB,FRA,Corporate,Corporate,0,0,0,A,K,2,No Deposit,,314.0,0,Transient,0.0,0,0,Check-Out,2016-10-11,True,1,R1,R1_total_tamu_0
+99308,City Hotel,0,88,2016,October,41,8,2,2,0,2.0,0,BB,CHE,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,108.0,0,3,Check-Out,2016-10-12,True,1,R2,R2_anak_tanpa_dewasa
+99338,City Hotel,0,338,2016,October,41,7,2,3,0,0.0,0,BB,FRA,Offline TA/TO,TA/TO,0,0,0,A,K,3,No Deposit,12.0,,68,Transient-Party,0.0,0,1,Check-Out,2016-10-12,True,1,R1,R1_total_tamu_0
+99402,City Hotel,0,125,2016,October,42,9,2,2,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,110.7,0,4,Check-Out,2016-10-13,True,1,R2,R2_anak_tanpa_dewasa
+99774,City Hotel,0,114,2016,October,42,12,1,4,0,0.0,0,BB,USA,Direct,Direct,0,0,0,D,D,1,No Deposit,14.0,,0,Transient,0.0,0,0,Check-Out,2016-10-17,True,1,R1,R1_total_tamu_0
+99880,City Hotel,0,165,2016,October,44,28,0,1,0,0.0,0,BB,DEU,Offline TA/TO,TA/TO,0,0,1,A,K,3,No Deposit,21.0,,92,Transient-Party,0.0,0,0,Check-Out,2016-10-29,True,1,R1,R1_total_tamu_0
+99919,City Hotel,0,57,2016,October,42,15,2,3,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,110.36,0,2,Check-Out,2016-10-20,True,1,R2,R2_anak_tanpa_dewasa
+100042,City Hotel,0,66,2016,October,43,20,0,2,0,2.0,0,BB,RUS,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,108.0,0,1,Check-Out,2016-10-22,True,1,R2,R2_anak_tanpa_dewasa
+100060,City Hotel,0,130,2016,October,43,21,0,2,0,2.0,0,BB,IRL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,110.7,0,1,Check-Out,2016-10-23,True,1,R2,R2_anak_tanpa_dewasa
+100273,City Hotel,0,10,2016,October,42,14,4,7,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,K,2,No Deposit,39.0,,0,Transient-Party,0.0,0,0,Check-Out,2016-10-25,True,1,R1,R1_total_tamu_0
+100380,City Hotel,0,208,2016,October,44,23,2,2,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,3,No Deposit,9.0,,0,Transient-Party,88.77,0,2,Check-Out,2016-10-27,True,1,R2,R2_anak_tanpa_dewasa
+100451,City Hotel,0,216,2016,October,44,23,2,3,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,83.83,0,3,Check-Out,2016-10-28,True,1,R2,R2_anak_tanpa_dewasa
+100487,City Hotel,0,0,2016,October,44,28,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-10-28,True,1,R1,R1_total_tamu_0
+100563,City Hotel,0,88,2016,October,41,7,6,16,0,0.0,0,SC,POL,Corporate,Corporate,0,0,0,A,K,7,No Deposit,193.0,,0,Transient-Party,0.0,0,1,Check-Out,2016-10-29,True,1,R1,R1_total_tamu_0
+100635,City Hotel,0,0,2016,October,44,27,0,3,0,2.0,0,HB,FRA,Online TA,TA/TO,0,0,0,F,B,3,No Deposit,9.0,,0,Transient,18.6,0,2,Check-Out,2016-10-30,True,1,R2,R2_anak_tanpa_dewasa
+100673,City Hotel,0,92,2016,October,44,29,1,1,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,81.5,0,2,Check-Out,2016-10-31,True,1,R2,R2_anak_tanpa_dewasa
+100780,City Hotel,0,0,2016,November,45,1,0,0,0,0.0,0,SC,PRT,Groups,TA/TO,1,0,0,A,K,1,No Deposit,37.0,,0,Transient,0.0,0,0,Check-Out,2016-11-01,True,1,R1,R1_total_tamu_0
+100806,City Hotel,0,241,2016,October,44,29,2,2,0,2.0,0,BB,SWE,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,81.76,0,1,Check-Out,2016-11-02,True,1,R2,R2_anak_tanpa_dewasa
+100870,City Hotel,0,200,2016,October,45,31,1,2,0,2.0,0,BB,CHE,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,82.92,0,3,Check-Out,2016-11-03,True,1,R2,R2_anak_tanpa_dewasa
+100945,City Hotel,0,182,2016,October,45,31,1,3,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,83.5,0,1,Check-Out,2016-11-04,True,1,R2,R2_anak_tanpa_dewasa
+101329,City Hotel,0,0,2016,November,46,11,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,A,0,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-11-11,True,1,R1,R1_total_tamu_0
+101399,City Hotel,0,57,2016,November,46,9,0,2,0,0.0,0,SC,SGP,Direct,Direct,0,0,0,A,K,0,No Deposit,14.0,,0,Transient,165.38,0,2,Check-Out,2016-11-11,True,1,R1,R1_total_tamu_0
+101401,City Hotel,0,74,2016,November,46,7,1,3,0,0.0,0,SC,LUX,Online TA,TA/TO,0,0,0,A,K,3,No Deposit,9.0,,0,Transient,168.3,0,1,Check-Out,2016-11-11,True,1,R1,R1_total_tamu_0
+101794,City Hotel,0,140,2016,September,39,22,16,41,0,0.0,0,SC,GBR,Online TA,TA/TO,0,0,0,A,K,12,No Deposit,9.0,,0,Transient,8.34,0,2,Check-Out,2016-11-18,True,1,R1,R1_total_tamu_0
+101804,City Hotel,0,0,2016,November,47,19,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,A,0,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-11-19,True,1,R1,R1_total_tamu_0
+101805,City Hotel,0,0,2016,November,47,19,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,A,0,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-11-19,True,1,R1,R1_total_tamu_0
+101957,City Hotel,0,37,2016,November,47,17,1,3,0,0.0,0,SC,BRA,Online TA,TA/TO,0,0,0,A,K,1,No Deposit,9.0,,0,Transient,97.4,1,1,Check-Out,2016-11-21,True,1,R1,R1_total_tamu_0
+102008,City Hotel,0,1,2016,November,47,18,1,2,0,0.0,0,SC,FRA,Online TA,TA/TO,0,0,0,A,K,1,No Deposit,9.0,,0,Transient,92.67,0,2,Check-Out,2016-11-21,True,1,R1,R1_total_tamu_0
+102054,City Hotel,0,0,2016,November,48,23,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,A,0,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-11-23,True,1,R1,R1_total_tamu_0
+102055,City Hotel,0,0,2016,November,48,23,0,0,0,0.0,0,BB,PRT,Corporate,Corporate,1,0,0,A,A,0,No Deposit,,40.0,0,Transient,0.0,0,0,Check-Out,2016-11-23,True,1,R1,R1_total_tamu_0
+102129,City Hotel,0,216,2016,November,48,22,0,1,0,0.0,0,BB,PRT,Groups,Corporate,0,0,0,A,A,2,No Deposit,,233.0,0,Transient,0.0,0,0,Check-Out,2016-11-23,True,1,R1,R1_total_tamu_0
+102150,City Hotel,0,14,2016,November,47,18,2,3,0,0.0,0,BB,CHE,Offline TA/TO,TA/TO,0,0,0,A,K,3,No Deposit,25.0,,0,Transient-Party,0.0,0,0,Check-Out,2016-11-23,True,1,R1,R1_total_tamu_0
+102155,City Hotel,0,0,2016,November,48,24,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,A,0,No Deposit,9.0,,0,Transient,0.0,0,2,Check-Out,2016-11-24,True,1,R1,R1_total_tamu_0
+102157,City Hotel,0,0,2016,November,48,24,0,0,0,0.0,0,HB,PRT,Offline TA/TO,TA/TO,1,0,0,A,D,0,No Deposit,28.0,,0,Transient,0.0,0,0,Check-Out,2016-11-24,True,1,R1,R1_total_tamu_0
+102185,City Hotel,0,19,2016,November,48,26,4,7,0,0.0,0,SC,USA,Online TA,TA/TO,0,0,1,A,K,4,No Deposit,11.0,,0,Group,6.4,0,0,Check-Out,2016-12-07,True,1,R1,R1_total_tamu_0
+102258,City Hotel,0,0,2016,November,48,26,0,0,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,1,0,0,A,D,0,No Deposit,28.0,,0,Transient,0.0,0,0,Check-Out,2016-11-26,True,1,R1,R1_total_tamu_0
+102296,City Hotel,0,0,2016,November,48,26,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,A,0,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-11-26,True,1,R1,R1_total_tamu_0
+102319,City Hotel,0,2,2016,November,47,16,2,8,0,0.0,0,SC,ITA,Offline TA/TO,TA/TO,0,0,0,A,K,6,No Deposit,371.0,,0,Transient-Party,0.0,0,0,Check-Out,2016-11-26,True,1,R1,R1_total_tamu_0
+102611,City Hotel,0,0,2016,December,49,3,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,A,0,No Deposit,9.0,,0,Transient,0.0,0,0,Check-Out,2016-12-03,True,1,R1,R1_total_tamu_0
+102630,City Hotel,0,53,2016,November,49,29,0,4,0,2.0,0,BB,ROU,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,77.86,0,2,Check-Out,2016-12-03,True,1,R2,R2_anak_tanpa_dewasa
+102710,City Hotel,0,0,2016,December,50,5,0,0,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,1,0,0,A,K,0,No Deposit,27.0,,0,Transient,0.0,0,0,Check-Out,2016-12-05,True,1,R1,R1_total_tamu_0
+102776,City Hotel,0,38,2016,December,49,2,2,2,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,77.86,0,1,Check-Out,2016-12-06,True,1,R2,R2_anak_tanpa_dewasa
+102805,City Hotel,0,0,2016,December,50,6,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,1,Check-Out,2016-12-06,True,1,R1,R1_total_tamu_0
+102812,City Hotel,0,0,2016,December,50,7,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,7.0,,0,Transient,0.0,0,1,Check-Out,2016-12-07,True,1,R1,R1_total_tamu_0
+102938,City Hotel,0,56,2016,December,50,7,0,3,0,2.0,0,BB,ITA,Online TA,TA/TO,0,0,0,B,A,1,No Deposit,9.0,,0,Transient,82.44,0,1,Check-Out,2016-12-10,True,1,R2,R2_anak_tanpa_dewasa
+102949,City Hotel,0,61,2016,December,50,8,0,2,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient-Party,91.6,0,0,Check-Out,2016-12-10,True,1,R2,R2_anak_tanpa_dewasa
+102998,City Hotel,0,56,2016,December,50,8,0,3,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,82.44,0,1,Check-Out,2016-12-11,True,1,R2,R2_anak_tanpa_dewasa
+103264,City Hotel,0,0,2016,December,52,18,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,D,K,1,No Deposit,7.0,,0,Transient,0.0,0,1,Check-Out,2016-12-18,True,1,R1,R1_total_tamu_0
+103317,City Hotel,0,0,2016,December,52,20,0,0,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,1,0,0,A,D,0,No Deposit,28.0,,0,Transient,0.0,0,0,Check-Out,2016-12-20,True,1,R1,R1_total_tamu_0
+103361,City Hotel,0,109,2016,December,51,16,2,3,0,2.0,0,BB,BRA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,77.86,0,2,Check-Out,2016-12-21,True,1,R2,R2_anak_tanpa_dewasa
+103477,City Hotel,0,197,2016,December,52,21,1,4,0,3.0,0,HB,FRA,Offline TA/TO,TA/TO,0,0,0,A,A,7,No Deposit,3.0,,0,Transient-Party,43.8,0,0,Check-Out,2016-12-26,True,1,R2,R2_anak_tanpa_dewasa
+103612,City Hotel,0,104,2016,December,53,25,2,1,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,A,1,No Deposit,9.0,,0,Transient,91.6,0,2,Check-Out,2016-12-28,True,1,R2,R2_anak_tanpa_dewasa
+103622,City Hotel,0,104,2016,December,53,25,2,1,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,91.6,0,2,Check-Out,2016-12-28,True,1,R2,R2_anak_tanpa_dewasa
+103635,City Hotel,0,247,2016,December,52,24,2,3,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,67.26,0,1,Check-Out,2016-12-29,True,1,R2,R2_anak_tanpa_dewasa
+103714,City Hotel,0,255,2016,December,53,27,0,3,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,K,3,No Deposit,79.0,,0,Transient,20.88,0,0,Check-Out,2016-12-30,True,1,R1,R1_total_tamu_0
+103961,City Hotel,0,0,2017,January,1,3,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,0,Check-Out,2017-01-03,True,1,R1,R1_total_tamu_0
+104061,City Hotel,0,110,2017,January,1,3,0,2,0,2.0,0,BB,ESP,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,91.6,0,1,Check-Out,2017-01-05,True,1,R2,R2_anak_tanpa_dewasa
+104145,City Hotel,0,177,2016,December,53,30,2,5,0,0.0,0,BB,PRT,Direct,Direct,0,0,0,E,K,2,No Deposit,,,0,Transient,1.29,0,2,Check-Out,2017-01-06,True,1,R1,R1_total_tamu_0
+104231,City Hotel,0,0,2017,January,2,9,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,2,Check-Out,2017-01-09,True,1,R1,R1_total_tamu_0
+104260,City Hotel,0,128,2017,January,1,6,1,2,0,2.0,0,BB,THA,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,82.44,0,0,Check-Out,2017-01-09,True,1,R2,R2_anak_tanpa_dewasa
+104516,City Hotel,0,125,2017,January,1,1,4,10,0,0.0,0,SC,PRT,Online TA,TA/TO,0,0,0,D,K,2,No Deposit,9.0,,0,Transient,27.69,0,2,Check-Out,2017-01-15,True,1,R1,R1_total_tamu_0
+104547,City Hotel,0,137,2017,January,2,13,2,2,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,86.86,0,0,Check-Out,2017-01-17,True,1,R2,R2_anak_tanpa_dewasa
+104739,City Hotel,0,76,2017,January,3,15,2,4,0,2.0,0,BB,BRA,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,77.86,0,2,Check-Out,2017-01-21,True,1,R2,R2_anak_tanpa_dewasa
+104879,City Hotel,0,16,2017,January,3,20,2,2,0,2.0,0,BB,PRT,Direct,Direct,0,0,0,B,B,1,No Deposit,,,0,Transient-Party,6.0,1,1,Check-Out,2017-01-24,True,1,R2,R2_anak_tanpa_dewasa
+105106,City Hotel,0,0,2017,January,5,30,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,0,Check-Out,2017-01-30,True,1,R1,R1_total_tamu_0
+105185,City Hotel,0,5,2017,February,5,2,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,0,0,0,E,E,0,No Deposit,9.0,,0,Transient,0.0,0,3,Check-Out,2017-02-02,True,1,R1,R1_total_tamu_0
+105351,City Hotel,0,0,2017,February,5,4,0,1,0,2.0,0,BB,PRT,Direct,Direct,0,0,0,A,A,1,No Deposit,,,0,Transient-Party,6.0,0,0,Check-Out,2017-02-05,True,1,R2,R2_anak_tanpa_dewasa
+105630,City Hotel,0,7,2017,February,7,13,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,D,D,1,No Deposit,7.0,,0,Transient,0.0,0,1,Check-Out,2017-02-13,True,1,R1,R1_total_tamu_0
+105726,City Hotel,0,0,2017,February,7,15,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,7.0,,0,Transient,0.0,0,1,Check-Out,2017-02-15,True,1,R1,R1_total_tamu_0
+105728,City Hotel,0,0,2017,February,7,15,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,7.0,,0,Transient,0.0,0,1,Check-Out,2017-02-15,True,1,R1,R1_total_tamu_0
+106556,City Hotel,0,0,2017,February,9,27,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,85.0,,0,Transient,0.0,0,0,Check-Out,2017-02-27,True,1,R1,R1_total_tamu_0
+106561,City Hotel,0,11,2017,January,3,15,13,30,0,0.0,0,SC,USA,Online TA,TA/TO,0,0,0,A,K,14,No Deposit,9.0,,0,Transient,0.0,0,0,Check-Out,2017-02-27,True,1,R1,R1_total_tamu_0
+106562,City Hotel,0,1,2017,February,7,12,5,10,0,0.0,0,SC,GBR,Online TA,TA/TO,0,0,0,D,K,8,No Deposit,9.0,,0,Transient,35.81,0,0,Check-Out,2017-02-27,True,1,R1,R1_total_tamu_0
+106570,City Hotel,0,0,2017,February,9,27,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,3,Check-Out,2017-02-27,True,1,R1,R1_total_tamu_0
+106647,City Hotel,0,0,2017,March,9,1,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,2,Check-Out,2017-03-01,True,1,R1,R1_total_tamu_0
+106706,City Hotel,0,0,2017,March,9,1,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,2,Check-Out,2017-03-01,True,1,R1,R1_total_tamu_0
+106790,City Hotel,0,201,2017,February,9,27,1,3,0,2.0,0,BB,NLD,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,76.16,0,2,Check-Out,2017-03-03,True,1,R2,R2_anak_tanpa_dewasa
+106833,City Hotel,0,50,2017,March,9,1,0,3,0,0.0,0,BB,IRN,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,86.0,,0,Transient,86.4,0,1,Check-Out,2017-03-04,True,1,R1,R1_total_tamu_0
+107026,City Hotel,0,37,2017,February,8,22,3,9,0,0.0,0,BB,ITA,Offline TA/TO,TA/TO,0,0,0,A,K,4,No Deposit,28.0,,0,Transient,0.0,0,0,Check-Out,2017-03-06,True,1,R1,R1_total_tamu_0
+107027,City Hotel,0,2,2017,March,10,6,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,0,0,0,D,K,0,No Deposit,9.0,,0,Transient,0.0,0,0,Check-Out,2017-03-06,True,1,R1,R1_total_tamu_0
+107033,City Hotel,0,0,2017,March,10,7,0,0,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,1,0,0,A,K,1,No Deposit,22.0,,0,Transient,0.0,0,0,Check-Out,2017-03-07,True,1,R1,R1_total_tamu_0
+107154,City Hotel,0,51,2017,March,10,8,0,0,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,D,1,No Deposit,28.0,,0,Transient,0.0,0,0,Check-Out,2017-03-08,True,1,R1,R1_total_tamu_0
+107157,City Hotel,0,0,2017,March,10,9,0,0,0,0.0,0,BB,PRT,Offline TA/TO,TA/TO,1,0,0,A,K,0,No Deposit,15.0,,0,Transient,0.0,0,0,Check-Out,2017-03-09,True,1,R1,R1_total_tamu_0
+107510,City Hotel,0,17,2017,March,9,3,3,7,0,0.0,0,SC,FRA,Online TA,TA/TO,0,0,0,E,K,1,No Deposit,354.0,,0,Transient,0.0,0,0,Check-Out,2017-03-13,True,1,R1,R1_total_tamu_0
+107543,City Hotel,0,0,2017,March,11,15,0,0,0,0.0,0,SC,PRT,Offline TA/TO,TA/TO,1,0,0,A,K,0,No Deposit,132.0,,0,Transient,0.0,0,0,Check-Out,2017-03-15,True,1,R1,R1_total_tamu_0
+107594,City Hotel,0,0,2017,March,9,4,4,7,0,0.0,0,SC,PRT,Online TA,TA/TO,0,0,0,A,K,5,No Deposit,9.0,,0,Transient,8.0,0,0,Check-Out,2017-03-15,True,1,R1,R1_total_tamu_0
+107676,City Hotel,0,0,2017,March,11,17,0,0,0,0.0,0,SC,PRT,Online TA,TA/TO,1,0,0,A,K,0,No Deposit,9.0,,0,Transient,0.0,0,0,Check-Out,2017-03-17,True,1,R1,R1_total_tamu_0
+107977,City Hotel,0,0,2017,March,12,21,0,0,0,0.0,0,SC,GBR,Online TA,TA/TO,1,0,0,A,A,2,No Deposit,9.0,,0,Transient,0.0,1,1,Check-Out,2017-03-21,True,1,R1,R1_total_tamu_0
+107992,City Hotel,0,0,2017,March,10,7,4,10,0,0.0,0,SC,PRT,Direct,Direct,0,0,0,A,K,8,No Deposit,,,0,Transient,0.0,0,1,Check-Out,2017-03-21,True,1,R1,R1_total_tamu_0
+108233,City Hotel,0,0,2017,March,12,24,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,C,0,No Deposit,155.0,,0,Transient,0.0,0,1,Check-Out,2017-03-24,True,1,R1,R1_total_tamu_0
+108234,City Hotel,0,0,2017,March,12,24,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,G,0,No Deposit,86.0,,0,Transient,0.0,0,0,Check-Out,2017-03-24,True,1,R1,R1_total_tamu_0
+108235,City Hotel,0,0,2017,March,12,24,0,0,0,0.0,0,BB,PRT,Online TA,TA/TO,1,0,0,A,G,0,No Deposit,86.0,,0,Transient,0.0,0,0,Check-Out,2017-03-24,True,1,R1,R1_total_tamu_0
+108456,City Hotel,0,34,2017,March,12,21,2,5,0,1.0,0,BB,BLR,Direct,Direct,0,0,0,B,A,1,No Deposit,14.0,,0,Transient,93.82,0,0,Check-Out,2017-03-28,True,1,R2,R2_anak_tanpa_dewasa
+108939,City Hotel,0,82,2017,April,13,1,2,1,0,2.0,0,BB,FRA,Direct,Direct,0,0,0,B,B,0,No Deposit,14.0,,0,Transient-Party,98.55,0,0,Check-Out,2017-04-04,True,1,R2,R2_anak_tanpa_dewasa
+109038,City Hotel,0,2,2017,March,10,9,8,19,0,0.0,0,SC,PRT,Direct,Direct,0,0,0,G,K,14,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2017-04-05,True,1,R1,R1_total_tamu_0
+109430,City Hotel,0,177,2017,April,14,7,2,2,0,2.0,0,BB,LUX,Online TA,TA/TO,0,0,0,B,A,1,No Deposit,9.0,,0,Transient,103.05,0,0,Check-Out,2017-04-11,True,1,R2,R2_anak_tanpa_dewasa
+109456,City Hotel,0,202,2017,April,15,9,2,1,0,2.0,0,BB,USA,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,103.05,0,1,Check-Out,2017-04-12,True,1,R2,R2_anak_tanpa_dewasa
+109685,City Hotel,0,182,2017,April,15,11,0,4,0,2.0,0,BB,BEL,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,103.05,0,2,Check-Out,2017-04-15,True,1,R2,R2_anak_tanpa_dewasa
+109702,City Hotel,0,181,2017,April,15,10,1,4,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,A,1,No Deposit,9.0,,0,Transient,103.05,0,2,Check-Out,2017-04-15,True,1,R2,R2_anak_tanpa_dewasa
+109945,City Hotel,0,10,2017,April,15,14,2,3,0,0.0,0,SC,ESP,Direct,Direct,0,0,0,D,K,1,No Deposit,14.0,,0,Transient,0.0,0,1,Check-Out,2017-04-19,True,1,R1,R1_total_tamu_0
+110065,City Hotel,0,255,2017,April,15,13,2,6,0,2.0,0,BB,USA,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,101.7,0,1,Check-Out,2017-04-21,True,1,R2,R2_anak_tanpa_dewasa
+110280,City Hotel,1,132,2017,April,17,25,0,0,0,0.0,0,BB,FRA,Online TA,TA/TO,0,0,0,D,K,1,No Deposit,9.0,,0,Transient,0.0,0,3,Canceled,2017-04-25,True,1,R1,R1_total_tamu_0
+110301,City Hotel,0,7,2017,April,16,20,2,3,0,0.0,0,SC,PRT,Corporate,Corporate,0,0,0,A,K,1,No Deposit,,460.0,0,Transient,0.0,0,1,Check-Out,2017-04-25,True,1,R1,R1_total_tamu_0
+110404,City Hotel,0,202,2017,April,17,23,2,2,0,2.0,0,BB,CHE,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,114.5,0,3,Check-Out,2017-04-27,True,1,R2,R2_anak_tanpa_dewasa
+111027,City Hotel,0,0,2017,May,18,5,0,0,0,0.0,0,SC,PRT,Complementary,Direct,1,0,0,C,C,0,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2017-05-05,True,1,R1,R1_total_tamu_0
+111042,City Hotel,0,17,2017,April,17,27,2,6,0,0.0,0,SC,ESP,Offline TA/TO,TA/TO,0,0,0,D,K,7,No Deposit,290.0,,0,Transient,0.0,0,0,Check-Out,2017-05-05,True,1,R1,R1_total_tamu_0
+111406,City Hotel,0,33,2017,May,19,9,0,1,0,0.0,0,SC,PRT,Offline TA/TO,TA/TO,0,0,0,E,G,3,No Deposit,87.0,,0,Transient,200.0,0,0,Check-Out,2017-05-10,True,1,R1,R1_total_tamu_0
+111531,City Hotel,0,35,2017,May,19,10,0,2,0,0.0,0,BB,IRL,Groups,TA/TO,0,0,0,A,A,3,No Deposit,39.0,,0,Transient-Party,0.0,0,0,Check-Out,2017-05-12,True,1,R1,R1_total_tamu_0
+111709,City Hotel,0,31,2017,May,20,14,0,0,0,0.0,0,BB,PRT,Groups,Corporate,0,0,0,A,D,2,No Deposit,459.0,,0,Transient-Party,0.0,0,0,Check-Out,2017-05-14,True,1,R1,R1_total_tamu_0
+111710,City Hotel,0,6,2017,May,20,14,0,0,0,0.0,0,BB,PRT,Groups,Corporate,0,0,0,A,A,1,No Deposit,,169.0,0,Transient-Party,0.0,0,0,Check-Out,2017-05-14,True,1,R1,R1_total_tamu_0
+111980,City Hotel,0,0,2017,May,20,17,0,1,0,0.0,0,SC,IND,Direct,Direct,0,0,0,A,K,4,No Deposit,,,0,Transient,0.0,0,0,Check-Out,2017-05-18,True,1,R1,R1_total_tamu_0
+112471,City Hotel,0,75,2017,May,20,20,2,2,0,0.0,0,SC,GBR,Groups,TA/TO,0,0,0,A,K,3,No Deposit,229.0,,0,Transient-Party,0.0,0,1,Check-Out,2017-05-24,True,1,R1,R1_total_tamu_0
+112558,City Hotel,0,1,2017,May,21,23,0,2,0,0.0,0,SC,PRT,Direct,Direct,0,0,0,A,K,2,No Deposit,,,0,Transient,0.0,1,0,Check-Out,2017-05-25,True,1,R1,R1_total_tamu_0
+112730,City Hotel,0,248,2017,May,21,25,0,3,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,123.05,0,2,Check-Out,2017-05-28,True,1,R2,R2_anak_tanpa_dewasa
+112754,City Hotel,0,159,2017,May,21,24,0,4,0,3.0,0,HB,FRA,Online TA,TA/TO,0,0,0,A,A,5,No Deposit,83.0,,0,Transient,129.6,0,0,Check-Out,2017-05-28,True,1,R2,R2_anak_tanpa_dewasa
+113188,City Hotel,0,0,2017,June,23,4,0,0,0,0.0,0,HB,PRT,Groups,TA/TO,1,0,0,A,K,0,No Deposit,229.0,,0,Transient-Party,0.0,0,1,Check-Out,2017-06-04,True,1,R1,R1_total_tamu_0
+113521,City Hotel,0,40,2017,June,23,8,0,1,2,0.0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,2,No Deposit,9.0,,0,Transient,140.0,0,2,Check-Out,2017-06-08,True,1,R6,R6_tgl_checkout_tidak_konsisten
+113741,City Hotel,0,239,2017,June,23,4,2,5,0,1.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient-Party,107.45,0,1,Check-Out,2017-06-11,True,1,R2,R2_anak_tanpa_dewasa
+113892,City Hotel,0,28,2017,June,24,13,0,1,0,2.0,0,SC,DEU,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,9.0,,0,Transient-Party,109.0,0,2,Check-Out,2017-06-14,True,1,R2,R2_anak_tanpa_dewasa
+113893,City Hotel,0,28,2017,June,24,13,0,1,0,2.0,0,SC,DEU,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,9.0,,0,Transient-Party,109.0,0,2,Check-Out,2017-06-14,True,1,R2,R2_anak_tanpa_dewasa
+114002,City Hotel,0,40,2017,June,24,15,0,1,2,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,F,F,2,No Deposit,9.0,,0,Transient-Party,230.0,0,0,Check-Out,2017-06-15,True,1,R6,R6_tgl_checkout_tidak_konsisten
+114003,City Hotel,0,40,2017,June,24,15,0,1,2,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,F,F,2,No Deposit,9.0,,0,Transient-Party,230.0,0,0,Check-Out,2017-06-15,True,1,R6,R6_tgl_checkout_tidak_konsisten
+114583,City Hotel,0,26,2017,June,25,19,1,4,0,0.0,0,SC,GBR,Online TA,TA/TO,0,0,0,D,K,2,No Deposit,9.0,,0,Transient,90.0,0,1,Check-Out,2017-06-24,True,1,R1,R1_total_tamu_0
+114908,City Hotel,0,1,2017,June,26,28,0,0,0,0.0,0,BB,PRT,Aviation,Corporate,0,0,0,A,A,1,No Deposit,,153.0,0,Transient,0.0,0,0,Check-Out,2017-06-28,True,1,R1,R1_total_tamu_0
+114911,City Hotel,0,1,2017,June,26,28,0,0,0,0.0,0,BB,PRT,Aviation,Corporate,0,0,0,A,A,1,No Deposit,,153.0,0,Transient,0.0,0,0,Check-Out,2017-06-28,True,1,R1,R1_total_tamu_0
+115029,City Hotel,0,107,2017,June,26,27,0,3,0,0.0,0,BB,CHE,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,7.0,,0,Transient,100.8,0,0,Check-Out,2017-06-30,True,1,R1,R1_total_tamu_0
+115091,City Hotel,0,1,2017,June,26,30,0,1,0,0.0,0,SC,PRT,Complementary,Direct,0,0,0,E,K,0,No Deposit,,,0,Transient,0.0,1,1,Check-Out,2017-07-01,True,1,R1,R1_total_tamu_0
+115956,City Hotel,0,250,2017,July,27,8,2,3,0,2.0,0,BB,JOR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,93.65,0,1,Check-Out,2017-07-13,True,1,R2,R2_anak_tanpa_dewasa
+116198,City Hotel,0,315,2017,July,28,11,0,5,0,2.0,0,BB,FRA,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,91.85,0,3,Check-Out,2017-07-16,True,1,R2,R2_anak_tanpa_dewasa
+116251,City Hotel,0,44,2017,July,28,15,1,1,0,0.0,0,SC,SWE,Online TA,TA/TO,0,0,0,A,K,2,No Deposit,425.0,,0,Transient,73.8,0,0,Check-Out,2017-07-17,True,1,R1,R1_total_tamu_0
+116534,City Hotel,0,2,2017,July,28,15,2,5,0,0.0,0,SC,RUS,Online TA,TA/TO,0,0,0,A,K,1,No Deposit,9.0,,0,Transient-Party,22.86,0,1,Check-Out,2017-07-22,True,1,R1,R1_total_tamu_0
+116558,City Hotel,0,295,2017,July,29,20,0,2,0,2.0,0,BB,ZAF,Direct,Direct,0,0,0,B,B,0,No Deposit,,,0,Transient-Party,91.4,0,1,Check-Out,2017-07-22,True,1,R2,R2_anak_tanpa_dewasa
+116832,City Hotel,0,14,2017,July,30,24,1,1,0,3.0,0,BB,PRT,Direct,Direct,0,0,0,A,A,1,No Deposit,,,0,Transient-Party,0.0,0,3,Check-Out,2017-07-26,True,1,R2,R2_anak_tanpa_dewasa
+117087,City Hotel,0,170,2017,July,30,27,0,2,0,0.0,0,BB,BRA,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,52.0,,0,Transient,0.0,0,0,Check-Out,2017-07-29,True,1,R1,R1_total_tamu_0
+117128,City Hotel,0,351,2017,July,30,27,0,3,0,2.0,0,BB,CHE,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,90.05,0,1,Check-Out,2017-07-30,True,1,R2,R2_anak_tanpa_dewasa
+117130,City Hotel,0,329,2017,July,30,24,1,5,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,B,0,No Deposit,9.0,,0,Transient,91.85,0,3,Check-Out,2017-07-30,True,1,R2,R2_anak_tanpa_dewasa
+117204,City Hotel,0,296,2017,July,30,27,1,3,0,2.0,0,BB,GBR,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,98.85,0,1,Check-Out,2017-07-31,True,1,R2,R2_anak_tanpa_dewasa
+117274,City Hotel,0,276,2017,July,31,30,2,1,0,2.0,0,BB,DEU,Online TA,TA/TO,0,0,0,B,B,1,No Deposit,9.0,,0,Transient,93.64,0,2,Check-Out,2017-08-02,True,1,R2,R2_anak_tanpa_dewasa
+117303,City Hotel,0,291,2017,July,30,29,2,2,0,2.0,0,BB,PRT,Online TA,TA/TO,0,0,0,B,A,0,No Deposit,9.0,,0,Transient,98.85,0,1,Check-Out,2017-08-02,True,1,R2,R2_anak_tanpa_dewasa
+117453,City Hotel,0,159,2017,July,31,31,1,3,0,2.0,0,SC,FRA,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,9.0,,0,Transient,121.88,0,1,Check-Out,2017-08-04,True,1,R2,R2_anak_tanpa_dewasa
+118200,City Hotel,0,10,2017,August,32,12,2,2,0,3.0,0,BB,MAR,Direct,Direct,0,0,0,B,A,1,No Deposit,,,0,Transient-Party,6.0,0,1,Check-Out,2017-08-16,True,1,R2,R2_anak_tanpa_dewasa

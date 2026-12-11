@@ -1,0 +1,7 @@
+langkah,baris_sebelum,baris_sesudah,baris_dikeluarkan,keterangan
+1. Duplikat,119390,119390,0,dipertahankan (booking rombongan)
+2. Standarisasi kategori,119390,119388,2,"meal Undefined->SC, CN->CHN, market_segment Undefined dipisah ke karantina (R7=2)"
+3. Missing values,119388,119388,0,"children->0, agent->'No Agent', company->has_company, country=unknown"
+4. Invalid values (flag & karantina),119388,118955,433,Dipisah ke file karantina: R1_total_tamu_0=180; R2_anak_tanpa_dewasa=223; R3_adr_negatif=1; R4_adr_ekstrem=1; R5_bayi_tidak_realistis=2; R6_tgl_checkout_tidak_konsisten=27
+5. Outlier adr,118955,118955,0,pertahankan
+6. Konversi tipe data,118955,118955,0,"datetime, int64, string, category"
