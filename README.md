@@ -9,8 +9,8 @@ Proyek ini menyiapkan dataset **Hotel Booking Demand** dari data mentah sampai s
 
 | Nama | NRP | Kontribusi |
 |---|---|---|
-| Christian Zarkasie | 5052251002 | Task A, Task B (quality assessment, issue log, indikator kualitas), Task E (EDA dan interpretasi) |
-| Clifton Pratomo | 5052251005 | Task A, Task C (cleaning, transformation, integrasi, sensitivity analysis), Task D (validation dan reproducibility) |
+| Christian Zarkasie | 5052251002 | Task A, Task B (quality assessment, issue log, indikator kualitas), Task E (EDA dan interpretasi), Task F |
+| Clifton Pratomo | 5052251005 | Task A, Task C (cleaning, transformation, integrasi, sensitivity analysis), Task D (validation dan reproducibility), Task F |
 
 ## Tujuan Proyek
 
