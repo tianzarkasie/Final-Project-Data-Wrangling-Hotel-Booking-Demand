@@ -1,0 +1,8 @@
+market_segment,jumlah_menginap,rata2_malam,median_malam,rata2_adr,total_nilai_booking,porsi_menginap_persen,porsi_nilai_booking_persen,tingkat_batal_persen
+Online TA,35554,3.328,3.0,114.106,13671737.59,47.505,52.72,36.752
+Offline TA/TO,15861,4.26,3.0,83.554,5645906.88,21.192,21.771,34.353
+Direct,10625,3.071,2.0,114.231,4093446.05,14.196,15.785,15.352
+Groups,7695,3.224,3.0,77.305,1868576.52,10.282,7.205,61.115
+Corporate,4289,1.981,1.0,67.301,577607.19,5.731,2.227,18.769
+Complementary,636,1.697,1.0,3.118,4806.53,0.85,0.019,12.155
+Aviation,183,3.781,3.0,100.569,70868.36,0.245,0.273,22.128

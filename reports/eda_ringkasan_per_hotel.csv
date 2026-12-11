@@ -1,0 +1,7 @@
+variabel,hotel,rata2,median,q1,q3,skewness
+lead_time (semua booking),City Hotel,109.853,74.0,23.0,164.0,1.391
+lead_time (semua booking),Resort Hotel,92.641,57.0,10.0,154.0,1.134
+"adr (tidak batal, adr > 0)",City Hotel,108.377,100.3,80.75,126.9,1.236
+"adr (tidak batal, adr > 0)",Resort Hotel,92.932,74.0,50.0,120.0,1.401
+total_malam (tidak batal),City Hotel,2.917,3.0,2.0,4.0,2.123
+total_malam (tidak batal),Resort Hotel,4.139,3.0,2.0,6.0,2.441

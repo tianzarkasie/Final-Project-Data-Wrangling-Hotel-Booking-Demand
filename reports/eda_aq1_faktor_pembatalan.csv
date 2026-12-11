@@ -1,0 +1,9 @@
+faktor,Cramér's V City Hotel,kategori tertinggi City Hotel,Cramér's V Resort Hotel,kategori tertinggi Resort Hotel,rata-rata Cramér's V
+deposit_type,0.519,Non Refund (99.8%),0.323,Non Refund (96.0%),0.421
+kelompok_lead_time,0.324,>365 (71.1%),0.289,>365 (46.6%),0.306
+market_segment,0.293,Groups (68.9%),0.253,Groups (42.4%),0.273
+distribution_channel,0.173,TA/TO (45.1%),0.136,TA/TO (31.5%),0.154
+customer_type,0.153,Contract (48.1%),0.141,Transient (31.2%),0.147
+arrival_date_month,0.056,April (46.3%),0.116,August (33.5%),0.086
+is_repeated_guest,0.064,0 (42.3%),0.104,0 (28.8%),0.084
+meal,0.046,BB (42.9%),0.109,FB (58.9%),0.078
