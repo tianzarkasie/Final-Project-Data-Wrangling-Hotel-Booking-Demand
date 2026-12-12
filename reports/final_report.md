@@ -17,7 +17,7 @@ Data booking hotel mentah tidak dapat langsung dianalisis karena mengandung nila
 
 Dataset berasal dari Antonio, de Almeida, & Nunes (2019), terdiri dari `H1.csv` (Resort Hotel, Algarve, 40.060 baris) dan `H2.csv` (City Hotel, Lisbon, 79.330 baris). Gabungan keduanya diverifikasi identik dengan `hotels.csv` (119.390 baris × 32 kolom), sehingga pipeline dimulai dari data paling mentah (H1 dan H2).
 
-- **Unit observasi:** 1 baris = 1 booking, tanggal kedatangan Juli 2015 – Agustus 2017.
+- **Unit observasi:** 1 baris = 1 booking, tanggal kedatangan Juli 2015 - Agustus 2017.
 - **Identifier:** tidak ada `booking_id`. Hal ini menjadi limitasi utama dalam menangani duplikat.
 - Seluruh variabel didokumentasikan di `reports/data_dictionary.csv`, termasuk tipe target dan nilai yang diharapkan.
 
@@ -42,9 +42,9 @@ Tiga strategi pengisian `country` dibandingkan dengan **controlled masking exper
 
 | Strategi | Akurasi |
 |---|---|
-| S1 – Modus global | 64,55% |
-| S2 – `'Unknown'` | tidak menebak |
-| S3 – Modus per kelompok | 61,64% |
+| S1 - Modus global | 64,55% |
+| S2 - `'Unknown'` | tidak menebak |
+| S3 - Modus per kelompok | 61,64% |
 
 Kedua strategi tebakan berada di bawah ambang 80% yang ditetapkan sebelum eksperimen, sehingga dipilih **`'Unknown'`**.
 
@@ -57,10 +57,10 @@ Kedua strategi tebakan berada di bawah ambang 80% yang ditetapkan sebelum eksper
 | `children` kosong (4 baris) | Diisi 0 | Jumlah sangat kecil |
 | `meal` 'Undefined', `country` 'CN' | 'SC', 'CHN' | Standardisasi kategori |
 | `distribution_channel` 'Undefined' | Modus per `market_segment` | Jalur booking ditentukan oleh segmen |
-| Pelanggaran R1–R7 (435 baris) | Di-flag dan dipisahkan ke `hotels_invalid_flagged.csv` | Tidak ada data yang hilang tanpa jejak |
+| Pelanggaran R1-R7 (435 baris) | Di-flag dan dipisahkan ke `hotels_invalid_flagged.csv` | Tidak ada data yang hilang tanpa jejak |
 | Outlier `adr` yang valid | Dipertahankan | Harga musim ramai / kamar premium |
 
-### 4.3 Transformasi dan integrasi (C3–C4)
+### 4.3 Transformasi dan integrasi (C3-C4)
 Tujuh operasi transformasi menghasilkan 13 kolom baru, antara lain `tanggal_kedatangan`, `total_malam`, `total_tamu`, `kelompok_lead_time`, dan `nilai_booking`. Integrasi menggabungkan H1 + H2 serta membentuk dua tabel turunan, `profil_negara` (AQ3) dan `profil_bulanan` (AQ2), dengan merge yang divalidasi 1:1.
 
 ### 4.4 Sensitivity analysis (C5)
@@ -88,7 +88,7 @@ Seluruh pipeline dapat dijalankan dengan `python run_pipeline.py` dari data ment
 
 ### AQ1: Faktor pembatalan
 - Tiga faktor dengan hubungan terkuat adalah `deposit_type` (Cramér's V 0,519 City / 0,323 Resort), `lead_time` (0,324 / 0,289), dan `market_segment` (0,293 / 0,253).
-- Pembatalan naik seiring `lead_time`: City Hotel dari 12,17% (0–7 hari) ke 71,10% (>365 hari), Resort Hotel dari 6,51% ke 46,62%.
+- Pembatalan naik seiring `lead_time`: City Hotel dari 12,17% (0-7 hari) ke 71,10% (>365 hari), Resort Hotel dari 6,51% ke 46,62%.
 - City Hotel lebih sering batal daripada Resort Hotel di setiap kelompok `lead_time` (keseluruhan 41,80% vs 27,78%).
 - Seperempat pembatalan terjadi 18 hari atau kurang sebelum kedatangan di City Hotel (16 hari di Resort Hotel). Inilah pembatalan yang paling sulit digantikan tamu lain dan menjadi dasar strategi overbooking.
 
@@ -96,7 +96,7 @@ Seluruh pipeline dapat dijalankan dengan `python run_pipeline.py` dari data ment
 - Resort Hotel sangat musiman: ADR tertinggi di Agustus (183,72 Euro) dan terendah di November (50,15 Euro), sekitar 3,66 kali.
 - City Hotel stabil: ADR tertinggi di Mei (123,18 Euro) dan terendah di Januari (84,72 Euro), sekitar 1,45 kali.
 - Harga City Hotel mengikuti permintaan (korelasi 0,80), sedangkan harga Resort Hotel lebih ditentukan musim liburan (korelasi 0,27).
-- Pada bulan yang sama, ADR naik 12–23% per tahun.
+- Pada bulan yang sama, ADR naik 12-23% per tahun.
 
 ### AQ3: Segmen dan negara asal
 - Online TA mencakup 47,50% booking tidak batal.
@@ -113,7 +113,7 @@ Seluruh pipeline dapat dijalankan dengan `python run_pipeline.py` dari data ment
 1. Tidak adanya `booking_id` membuat status duplikat tidak dapat dipastikan.
 2. Pola `Non Refund` yang hampir 100% batal kemungkinan artefak pencatatan dari baris duplikat, bukan hubungan sebab-akibat.
 3. `country` booking batal kemungkinan diisi Portugal secara default (PRT 62,3% dari booking batal tetapi hanya 28,0% dari booking tidak batal).
-4. Data hanya mencakup 2 hotel di Portugal selama Juli 2015 – Agustus 2017, dan Juli–Agustus muncul 3 kali sementara bulan lain 2 kali.
+4. Data hanya mencakup 2 hotel di Portugal selama Juli 2015 - Agustus 2017, dan Juli-Agustus muncul 3 kali sementara bulan lain 2 kali.
 5. Bias preprocessing: 435 baris dikarantina, `country` kosong diisi `'Unknown'` dan dikeluarkan dari ranking negara, serta `adr = 0` dikeluarkan dari analisis harga.
 6. Analisis bersifat deskriptif; semua hubungan adalah asosiasi, bukan sebab-akibat.
 
@@ -123,7 +123,7 @@ Pipeline data wrangling berhasil mengubah 119.390 baris data mentah menjadi 118.
 
 ## Referensi
 
-Antonio, N., de Almeida, A., & Nunes, L. (2019). Hotel booking demand datasets. *Data in Brief, 22*, 41–49. https://doi.org/10.1016/j.dib.2018.11.126
+Antonio, N., de Almeida, A., & Nunes, L. (2019). Hotel booking demand datasets. *Data in Brief, 22*, 41-49. https://doi.org/10.1016/j.dib.2018.11.126
 
 ## Pernyataan Penggunaan AI
 
