@@ -1,7 +1,7 @@
 # Final Report: Data Wrangling Hotel Booking Demand
 
-**Final Project Data Wrangling · Sains Data ITS**
-Christian Zarkasie (5052251002) · Clifton Pratomo (5052251005)
+**Final Project Data Wrangling - Sains Data ITS**
+Christian Zarkasie (5052251002) & Clifton Pratomo (5052251005)
 
 ---
 
