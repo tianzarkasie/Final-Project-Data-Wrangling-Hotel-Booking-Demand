@@ -2,7 +2,7 @@
 
 Proyek ini menyiapkan dataset **Hotel Booking Demand** dari data mentah sampai siap dianalisis, melalui tahapan data understanding, quality assessment, cleaning, transformation, validation, dan exploratory data analysis. Seluruh proses terdokumentasi, tervalidasi otomatis, dan dapat dijalankan ulang dari data asli dengan satu perintah.
 
-- **Kaggle Notebook:** [LINK KAGGLE]
+- **Kaggle Notebook:** [https://www.kaggle.com/code/christianzarkasie/hotel-booking-demand-data-wrangling]([url](https://www.kaggle.com/code/christianzarkasie/hotel-booking-demand-data-wrangling))
 - **Final report:** [`reports/final_report.md`](reports/final_report.md)
 
 ## Anggota Kelompok
@@ -135,10 +135,10 @@ Setiap notebook memiliki cell setup yang otomatis meng-clone repository dan berp
 
 ## Publikasi Kaggle
 
-Notebook ringkasan seluruh proyek dipublikasikan di Kaggle: **[LINK KAGGLE]**
+Notebook ringkasan seluruh proyek dipublikasikan di Kaggle: [https://www.kaggle.com/code/christianzarkasie/hotel-booking-demand-data-wrangling]([url](https://www.kaggle.com/code/christianzarkasie/hotel-booking-demand-data-wrangling))
 
 Versi notebooknya ada di [`notebooks/05_kaggle_publication.ipynb`](notebooks/05_kaggle_publication.ipynb).
 
 ## Pernyataan Penggunaan AI
 
-Proyek ini menggunakan bantuan AI (Claude, Anthropic) untuk membantu penulisan dan perbaikan kode, penjelasan metode, serta penyusunan dokumentasi. Seluruh kode telah dijalankan, diperiksa, dan dipahami oleh anggota kelompok, dan semua hasil analisis berasal dari output notebook yang dijalankan dengan data asli.
+Proyek ini menggunakan bantuan AI (Claude, Anthropic) untuk membantu struktur susunan dan perbaikan kode yang salah (serta proses eksekusi code), serta penyusunan dokumentasi. Seluruh ide dan arah kerja berasal dari anggota kelompok, tetapi untuk kelengkapannya dibantu disempurnakan oleh AI. Kemudian, seluruh kode telah dijalankan, diperiksa, dan dipahami oleh anggota kelompok, dan semua hasil analisis berasal dari output notebook yang dijalankan dengan data asli.
