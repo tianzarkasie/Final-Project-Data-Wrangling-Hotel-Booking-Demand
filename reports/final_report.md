@@ -127,4 +127,4 @@ Antonio, N., de Almeida, A., & Nunes, L. (2019). Hotel booking demand datasets. 
 
 ## Pernyataan Penggunaan AI
 
-Proyek ini menggunakan bantuan AI (Claude, Anthropic) untuk membantu penulisan dan perbaikan kode, penjelasan metode, serta penyusunan dokumentasi. Seluruh kode telah dijalankan, diperiksa, dan dipahami oleh anggota kelompok, dan semua hasil analisis berasal dari output notebook yang dijalankan dengan data asli.
+Proyek ini menggunakan bantuan AI (Claude, Anthropic) untuk membantu struktur susunan notebook dan perbaikan kode yang salah (proses eksekusi code), serta penyusunan dokumentasi & publikasi. Seluruh ide dan arah kerja berasal dari anggota kelompok, tetapi untuk kelengkapannya dibantu disempurnakan oleh AI. Kemudian, seluruh kode telah dijalankan, diperiksa, dan dipahami oleh anggota kelompok, dan semua hasil analisis berasal dari output notebook yang dijalankan dengan data asli.
