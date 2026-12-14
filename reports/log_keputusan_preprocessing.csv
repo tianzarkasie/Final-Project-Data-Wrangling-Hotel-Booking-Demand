@@ -1,0 +1,23 @@
+bagian,rujukan_task_b,isu,bukti,keputusan,alasan
+C1,B.3 / DQ07,country missing,488 baris,Kategori 'Unknown' (strategi: unknown),"Akurasi imputasi < 80% pada masking experiment (S1 64,55%, S3 61,64%); sekitar 1/3 hasil imputasi salah negara"
+C1,B.3 / DQ08,children missing,4 baris,Imputasi modus (0),Jumlah sangat kecil; mayoritas booking tanpa anak
+C1,B.3 / DQ06,agent missing,16340 baris,"Label 'No Agent', tipe string",Structural missing: booking tanpa agen
+C1,B.3 / DQ05,company missing,112593 baris,"Indikator has_company, kolom company di-drop",Structural missing; mayoritas kosong = bukan booking perusahaan
+C2.1,B.4 / DQ09-DQ10,Exact duplicates,31994 baris,Dipertahankan,Konsisten dengan booking rombongan; diuji di C5 (S-DUP)
+C2.2,B.5 / DQ11,meal 'Undefined',1169 baris,Diganti 'SC',Dokumentasi sumber: Undefined = SC
+C2.2,B.5 / DQ12,market_segment 'Undefined',2 baris,Flag R7 & pisahkan ke 'hotels_invalid_flagged.csv',Segmen dan saluran sama-sama tidak diketahui; dikarantina untuk audit
+C2.2,B.5 / DQ12,distribution_channel 'Undefined',5 baris,Modus per market_segment,Saluran ditentukan oleh segmen
+C2.2,B.5 / DQ13,Kode country bukan 3 huruf,1279 baris,CN diganti CHN,Standar ISO alpha-3
+C2.3,B.6 BR2 / DQ16,R1 total tamu 0,180 baris,Flag & pisahkan ke 'hotels_invalid_flagged.csv',Booking tanpa tamu tidak mungkin; dikarantina untuk audit
+C2.3,B.6 / DQ17,R2 anak tanpa dewasa,223 baris,Flag & pisahkan ke 'hotels_invalid_flagged.csv',Anak/bayi tidak bisa menginap tanpa orang dewasa; dikarantina untuk audit
+C2.3,B.6 / DQ18,R3 adr negatif,1 baris,Flag & pisahkan ke 'hotels_invalid_flagged.csv',Harga tidak mungkin negatif; dikarantina untuk audit
+C2.3,B.7 / DQ25,R4 adr > 1000,1 baris,Flag & pisahkan ke 'hotels_invalid_flagged.csv',Terpaut sangat jauh dari nilai lain: salah input; dikarantina sebagai bukti
+C2.3,B.7 / DQ27,R5 bayi > 2x dewasa,2 baris,Flag & pisahkan ke 'hotels_invalid_flagged.csv',Tidak realistis; children besar tidak dikarantina
+C2.3,B.6 BR6 / DQ23,R6 tanggal check-out tidak konsisten,27 baris,Flag & pisahkan ke 'hotels_invalid_flagged.csv',Tanggal check-out tidak konsisten; dikarantina agar bisa ditinjau ulang
+C2.3,B.6 BR4 / DQ21,V1 adr = 0 non-Complementary,1279 baris,Dipertahankan + flag adr_nol,Bisa promo/paket; dikecualikan dari rata-rata ADR
+C2.3,B.6 BR3 / DQ20,V2 Check-Out 0 malam,680 baris,Dipertahankan,Kemungkinan day use
+C2.3,B.6 BR5b / DQ22,V3 week number beda ISO,64054 baris,Dipertahankan,Beda sistem penomoran minggu
+C2.4,B.7 / DQ26,Outlier adr valid,lihat C2.4,Dipertahankan,Harga musim ramai nyata; diuji di C5 (S-ADR)
+C2.5,B.2 / DQ01-DQ04,Tipe data,15 kolom tidak sesuai,"datetime64, int64, string, category (bulan ordered)",Sesuai data dictionary
+C3,B.8 / DQ30,Tanggal terpecah 4 kolom,4 kolom,Kolom tanggal_kedatangan + turunan tanggal,Analisis berbasis waktu
+C4,A.2 / -,Integrasi,H1 + H2,Concat tervalidasi; profil_negara & profil_bulanan (merge 1:1),Mendukung AQ2 & AQ3

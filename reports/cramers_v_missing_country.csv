@@ -1,0 +1,12 @@
+variabel,cramers_v,p_value,"signifikan (p < 0,05)"
+market_segment,0.1175,0.0,Ya
+distribution_channel,0.1032,3.466348196374977e-274,Ya
+hotel,0.0835,5.901438445098352e-183,Ya
+arrival_date_month,0.0387,1.8096518432925922e-32,Ya
+reservation_status,0.0311,9.778587204813717e-26,Ya
+is_canceled,0.0309,1.1855084682712481e-26,Ya
+customer_type,0.0253,1.80492968651175e-16,Ya
+arrival_date_year,0.0242,7.529180792831654e-16,Ya
+meal,0.0211,7.649619706869612e-11,Ya
+deposit_type,0.0185,1.4177116403129956e-09,Ya
+is_repeated_guest,0.0086,0.0028198033917850086,Ya
