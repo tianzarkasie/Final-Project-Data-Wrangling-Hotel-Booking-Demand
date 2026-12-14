@@ -85,6 +85,16 @@ Final-Project-Data-Wrangling-Hotel-Booking-Demand/
 | **E. EDA & Interpretation** | `04` | Menjawab 3 AQ dengan visualisasi dan tabel ringkasan, menguji dampak keputusan preprocessing terhadap hasil, serta membahas limitasi dan bias. |
 | **F. Dokumentasi & Publikasi** | `05` | Repository GitHub dan Kaggle Notebook. |
 
+### Keputusan Utama
+
+| Masalah | Keputusan | Alasan |
+|---|---|---|
+| Duplikat 31.994 baris | Dipertahankan | Tidak ada `booking_id`, dan polanya konsisten dengan booking rombongan (Groups 41,61% vs 16,59%) |
+| `country` kosong (488) | Diisi `'Unknown'` | Akurasi tebakan metode lain hanya 62–65% |
+| 435 baris tidak valid (R1–R7) | Dikarantina, tidak dihapus | Data asli tetap bisa ditelusuri |
+| `adr = 0` | Dikeluarkan dari analisis harga | Booking gratis bukan harga sebenarnya |
+| Outlier `adr` | Tidak di-capping | Sensitivity analysis menunjukkan bulan puncak ADR tidak berubah |
+
 ## Hasil Validasi dan Kualitas Data
 
 **15/15 validation checks PASS.** Perbandingan indikator kualitas:
