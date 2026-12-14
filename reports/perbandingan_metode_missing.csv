@@ -1,4 +1,0 @@
-strategi,K1_akurasi_%,K2_salah_atribusi_%,K3_proporsi_PRT_%,K3_TVD_vs_asli,K4_cancel_rate_PRT_%,K4_top10_urutan_sama
-S1 - Modus global,64.55,35.45,41.1073,0.0024,56.2085,True
-S2 - Unknown,0.0,0.0,40.8656,0.0,56.6351,True
-S3 - Modus bersyarat,61.64,38.36,41.0696,0.002,56.2213,True
