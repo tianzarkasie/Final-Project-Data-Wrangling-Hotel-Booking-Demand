@@ -93,7 +93,7 @@ Final-Project-Data-Wrangling-Hotel-Booking-Demand/
 | `country` kosong (488) | Diisi `'Unknown'` | Akurasi tebakan metode lain hanya 62–65% |
 | 435 baris tidak valid (R1–R7) | Dikarantina, tidak dihapus | Data asli tetap bisa ditelusuri |
 | `adr = 0` | Dikeluarkan dari analisis harga | Booking gratis bukan harga sebenarnya |
-| Outlier `adr` | Tidak di-capping | Sensitivity analysis menunjukkan bulan puncak ADR tidak berubah |
+| Outlier `adr` | Tidak di capping | Sensitivity analysis menunjukkan bulan puncak ADR tidak berubah |
 
 ## Hasil Validasi dan Kualitas Data
 
@@ -110,6 +110,8 @@ Final-Project-Data-Wrangling-Hotel-Booking-Demand/
 | Type conformity | 53,12% | 100% |
 
 \* Uniqueness sengaja tidak dinaikkan karena baris duplikat dipertahankan sebagai booking rombongan.
+
+File lengkap: [`hasil_validasi.csv`](reports/hasil_validasi.csv) · [`quality_comparison.csv`](reports/quality_comparison.csv) · [`quality_issue_log.csv`](reports/quality_issue_log.csv)
 
 ## Temuan Utama
 
